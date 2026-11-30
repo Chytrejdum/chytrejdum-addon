@@ -92,6 +92,8 @@ Kolik kreditů zbývá, vidíš pořád dole v menu.
 - **Průběh a navržené odpovědi:** u delší práce vidíš, co parťák právě dělá, a postup zůstane sbalený nad
   odpovědí. Umí i počkat, až něco doběhne (aktualizace, záloha), a pak shrne výsledek. Pod odpovědí nabízí
   tlačítka s nejčastějšími odpověďmi – kliknutím je rovnou odešleš.
+- **Celé okno:** v panelu domácího systému běží aplikace bez jeho hlavičky a boční lišty. Zpět se dostaneš
+  položkou **Domácí systém** v našem menu.
 - **Stop, fronta a kopírování:** rozdělanou práci zastavíš tlačítkem **Stop** v bublině (co už je hotové, zůstane
   a jde vrátit). Když napíšeš další zprávu, než parťák odpoví, počká ve frontě a pošle se sama. Odpověď zkopíruješ
   tlačítkem **Kopírovat** pod ní.
