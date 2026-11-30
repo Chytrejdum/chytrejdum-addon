@@ -92,6 +92,9 @@ Kolik kreditů zbývá, vidíš pořád dole v menu.
 - **Průběh a navržené odpovědi:** u delší práce vidíš, co parťák právě dělá, a postup zůstane sbalený nad
   odpovědí. Umí i počkat, až něco doběhne (aktualizace, záloha), a pak shrne výsledek. Pod odpovědí nabízí
   tlačítka s nejčastějšími odpověďmi – kliknutím je rovnou odešleš.
+- **Stop, fronta a kopírování:** rozdělanou práci zastavíš tlačítkem **Stop** v bublině (co už je hotové, zůstane
+  a jde vrátit). Když napíšeš další zprávu, než parťák odpoví, počká ve frontě a pošle se sama. Odpověď zkopíruješ
+  tlačítkem **Kopírovat** pod ní.
 - **Soubory pro parťáka:** návod, ceník, poznámky, PDF nebo fotku přetáhni do rozhovoru (nebo „+“ → Soubor pro
   parťáka). Uloží se do sdílené složky `share/chytrejdum`, kam můžeš kopírovat i ze sítě, a parťák si je přečte, když
   mu o nich napíšeš. Umí text, PDF a obrázky do 25 MB; Word a Excel ulož jako PDF nebo CSV. Soubor zůstává doma, do
