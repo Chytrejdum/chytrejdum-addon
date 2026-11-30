@@ -89,6 +89,9 @@ Kolik kreditů zbývá, vidíš pořád dole v menu.
 - **Fotky a diktování:** tlačítkem **+** přiložíš až tři fotky (štítek, zapojení, chybová hláška, snímek
   obrazovky). Tlačítkem **Mluvit** zprávu nadiktuješ – řeč na text převádí tvůj prohlížeč nebo telefon.
   Čtení odpovědí přirozeným hlasem připravujeme.
+- **Průběh a navržené odpovědi:** u delší práce vidíš, co parťák právě dělá, a postup zůstane sbalený nad
+  odpovědí. Umí i počkat, až něco doběhne (aktualizace, záloha), a pak shrne výsledek. Pod odpovědí nabízí
+  tlačítka s nejčastějšími odpověďmi – kliknutím je rovnou odešleš.
 - **Povely hlasem:** jednoduchý povel („zhasni v kuchyni“) vyřídí domácí systém sám – hned, bez internetu
   a bez kreditů. Aby rozuměl i skloňovaným názvům („zapni lampu“), řekni parťákovi „přidej přezdívky pro hlas“:
   doplní k zařízením a místnostem české tvary a nabídne zařízení, která hlasu zatím vystavená nejsou. Jde vrátit.
