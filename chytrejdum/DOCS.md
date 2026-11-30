@@ -92,6 +92,10 @@ Kolik kreditů zbývá, vidíš pořád dole v menu.
 - **Průběh a navržené odpovědi:** u delší práce vidíš, co parťák právě dělá, a postup zůstane sbalený nad
   odpovědí. Umí i počkat, až něco doběhne (aktualizace, záloha), a pak shrne výsledek. Pod odpovědí nabízí
   tlačítka s nejčastějšími odpověďmi – kliknutím je rovnou odešleš.
+- **Soubory pro parťáka:** návod, ceník, poznámky, PDF nebo fotku přetáhni do rozhovoru (nebo „+“ → Soubor pro
+  parťáka). Uloží se do sdílené složky `share/chytrejdum`, kam můžeš kopírovat i ze sítě, a parťák si je přečte, když
+  mu o nich napíšeš. Umí text, PDF a obrázky do 25 MB; Word a Excel ulož jako PDF nebo CSV. Soubor zůstává doma, do
+  cloudu jde jen obsah toho, který parťák právě čte. Vypneš to v Hesla a soukromí → Co smí parťák → Sdílené soubory.
 - **Povely hlasem:** jednoduchý povel („zhasni v kuchyni“) vyřídí domácí systém sám – hned, bez internetu
   a bez kreditů. Aby rozuměl i skloňovaným názvům („zapni lampu“), řekni parťákovi „přidej přezdívky pro hlas“:
   doplní k zařízením a místnostem české tvary a nabídne zařízení, která hlasu zatím vystavená nejsou. Jde vrátit.
