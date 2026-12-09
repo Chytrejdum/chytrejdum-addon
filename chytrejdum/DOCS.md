@@ -90,8 +90,8 @@ Kolik kreditů zbývá, vidíš pořád dole v menu.
   obrazovky). Tlačítkem **Mluvit** zprávu nadiktuješ – řeč na text převádí tvůj prohlížeč nebo telefon.
   Čtení odpovědí přirozeným hlasem připravujeme.
 - **Průběh a navržené odpovědi:** u delší práce vidíš, co parťák právě dělá, a postup zůstane sbalený nad
-  odpovědí. Umí i počkat, až něco doběhne (aktualizace, záloha), a pak shrne výsledek. Pod odpovědí nabízí
-  tlačítka s nejčastějšími odpověďmi – kliknutím je rovnou odešleš.
+  odpovědí. Umí i počkat, až něco doběhne (aktualizace, záloha), a pak shrne výsledek. Nad polem pro psaní nabízí
+  tlačítka s odpověďmi a s tím, co by se ti k hotové věci mohlo hodit dál – ťuknutím je rovnou odešleš.
 - **Celé okno:** v panelu domácího systému běží aplikace bez jeho hlavičky a boční lišty. Zpět se dostaneš
   položkou **Domácí systém** v našem menu.
 - **Stop, fronta a kopírování:** rozdělanou práci zastavíš tlačítkem **Stop** v bublině (co už je hotové, zůstane
@@ -145,6 +145,10 @@ přihlašuje vlastním místním účtem „Parťák – ruční režim“.
 2. V panelu **Chytrej dům → Účet a doplňky** spáruj dům se svým účtem na
    [moje.chytrejdum.cz](https://moje.chytrejdum.cz).
 3. Pro plnou funkčnost aktivuj na portálu placenou AI.
+
+Při prvním otevření si zaškrtneš, které části chceš používat (zařízení, ovládací panely, kamery, síť,
+automatizace, správce domu). Ostatní nebudou v hlavním menu; kdykoli je zapneš v **Účet a doplňky → Nastavení →
+Co používám**. Vypnutá část jen zmizí z menu – doma dál všechno funguje.
 
 ## Co doplněk smí
 
@@ -328,6 +332,10 @@ automatically. It signs in to the home system with its own local account “Par�
 2. In **Chytrej dům → Account and add-ons**, link your home to your account at
    [moje.chytrejdum.cz](https://moje.chytrejdum.cz).
 3. For full functionality, activate paid AI in the portal.
+
+On the first start you tick the parts you want to use (devices, dashboards, cameras, network, automations, house
+manager). The rest stays out of the main menu; turn it on any time in **Account and add-ons → Settings → What I
+use**. A part you turn off only leaves the menu – everything at home keeps working.
 
 ### What the add-on can access
 
