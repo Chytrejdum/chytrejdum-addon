@@ -181,6 +181,19 @@ verzí aplikací v kontejnerech** (Docker, např. Frigate – dům řekne, že v
 Aktualizace i restart umí na požádání i parťák (restart vždy s potvrzením). Kdo má pomocníka z 0.9.106, spustí
 jednou příkaz, který aplikace ukáže – neobsahuje žádný klíč.
 
+**Pomocník jen z domácí sítě (od 0.9.125):** instalační skript i pomocník jsou součástí doplňku. Počítač
+s Proxmoxem si je stáhne přímo z něj v domácí síti (doplněk je na 20 minut nabídne, když ukazuje příkaz) a příkaz
+nese jejich otisky – co neodpovídá, se nespustí. Z internetu se při tom nestahuje nic a klíč nikam neodchází.
+Pomocník pak odpovídá jen adrese tvého domácího systému; když se ta adresa v síti změní, aplikace ukáže příkaz,
+kterým mu řekneš novou (doporučujeme dát domácímu systému v routeru pevnou adresu).
+
+**Příkazy v konzoli Proxmoxu (od 0.9.126):** *prohlížet* umí parťák sám – nastavení strojů, disky, protokoly,
+stav služeb (jen příkazy z pevného seznamu, které nic nemění, bez přístupu k heslům a klíčům). *Jiný příkaz*
+(třeba spuštění kontejneru s podrobným výpisem nebo opravu) smí spustit, jen když to povolíš **na Proxmoxu
+samotném**: v **Systém → Aktualizace → Příkazy v konzoli Proxmoxu pro parťáka** si necháš ukázat příkaz a vložíš
+ho do konzole Proxmoxu. Ani potom nic neproběhne samo: parťák ti pokaždé ukáže přesné znění příkazu s vysvětlením
+a čeká na tvoje potvrzení – i když má u Proxmoxu *Smí sám*. Zakážeš to stejnou cestou.
+
 **Potíže na Proxmoxu řeší parťák (od 0.9.124):** když přestanou nahrávat kamery, nenaběhne aplikace nebo selže
 záloha, napiš to parťákovi. S novou verzí pomocníka (aplikace ukáže jeden příkaz, bez klíče) umí zjistit, **kde
 došlo místo** (počítač, úložiště, každý kontejner), najít **největší složky**, přečíst **protokoly** počítače,
@@ -378,6 +391,21 @@ a snapshot, never a restart of the computer) and **watching versions of apps in 
 Frigate – the house tells you a new version is out; it does not install it). Your buddy can install updates and
 restart on request too (a restart is always confirmed). If you have the helper from 0.9.106, run once the
 command the app shows – it contains no key.
+
+**The helper only from your home network (since 0.9.125):** the install script and the helper are part of the
+add-on. The Proxmox computer downloads them straight from it on your home network (the add-on offers them for 20
+minutes while it shows the command) and the command carries their fingerprints – anything that does not match is
+not run. Nothing is downloaded from the internet and the key goes nowhere. The helper then answers only to the
+address of your home system; if that address changes, the app shows a command that tells it the new one (we
+recommend a fixed address for the home system in your router).
+
+**Commands in the Proxmox shell (since 0.9.126):** your buddy can *look* by itself – machine settings, disks, logs,
+service state (only commands from a fixed list that change nothing, with no access to passwords and keys).
+*Another command* (such as starting a container with a detailed output, or a repair) may run only if you allow
+it **on Proxmox itself**: in **System → Updates → Proxmox shell commands for your buddy** have the command shown
+and paste it into the Proxmox shell. Even then nothing runs by itself: every time your buddy shows you the exact
+command with an explanation and waits for your OK – even if Proxmox is set to *On its own*. You turn it off the
+same way.
 
 **Your buddy fixes trouble on Proxmox (since 0.9.124):** when cameras stop recording, an app does not start or a
 backup fails, tell your buddy. With the new version of the helper (the app shows one command, no key) it can find
