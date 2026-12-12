@@ -181,6 +181,16 @@ verzí aplikací v kontejnerech** (Docker, např. Frigate – dům řekne, že v
 Aktualizace i restart umí na požádání i parťák (restart vždy s potvrzením). Kdo má pomocníka z 0.9.106, spustí
 jednou příkaz, který aplikace ukáže – neobsahuje žádný klíč.
 
+**Potíže na Proxmoxu řeší parťák (od 0.9.124):** když přestanou nahrávat kamery, nenaběhne aplikace nebo selže
+záloha, napiš to parťákovi. S novou verzí pomocníka (aplikace ukáže jeden příkaz, bez klíče) umí zjistit, **kde
+došlo místo** (počítač, úložiště, každý kontejner), najít **největší složky**, přečíst **protokoly** počítače,
+kontejneru i aplikace v něm (např. Frigate) a poslední úlohy Proxmoxu. Napravit to umí **úklidem** (stažené balíčky,
+staré protokoly, nepoužívané obrazy aplikací, staré balíčky – nikdy záznamy, data ani zálohy), **zvětšením disku**
+kontejneru nebo virtuálního stroje (jen když je na úložišti dost místa; zmenšit zpět nejde) a **restartem aplikace**
+v kontejneru. Pomocník pořád není příkazový řádek – umí jen tyhle pevně dané kroky. Ve výchozím nastavení se parťák
+na každý zásah zeptá; když mu v **Hesla a soukromí → Co smí parťák** dáš u Proxmoxu *Smí sám*, vyřeší to bez
+ptaní (vypnutí stroje, návrat ke snapshotu a restart počítače potvrzuješ vždy).
+
 **Aktualizace domácího systému:** nastavení (samy v noci / jen na kliknutí) je nahoře, seznam je rozdělený na
 Systém, Aplikace a Zařízení a po kliknutí na Nainstalovat běží ukazatel průběhu (záloha → instalace → dokončení).
 
@@ -368,6 +378,17 @@ a snapshot, never a restart of the computer) and **watching versions of apps in 
 Frigate – the house tells you a new version is out; it does not install it). Your buddy can install updates and
 restart on request too (a restart is always confirmed). If you have the helper from 0.9.106, run once the
 command the app shows – it contains no key.
+
+**Your buddy fixes trouble on Proxmox (since 0.9.124):** when cameras stop recording, an app does not start or a
+backup fails, tell your buddy. With the new version of the helper (the app shows one command, no key) it can find
+**where space ran out** (the computer, storages, every container), find the **biggest folders**, read the **logs**
+of the computer, a container and an app in it (e.g. Frigate) and the latest Proxmox tasks. It can fix things by
+**cleaning up** (downloaded packages, old logs, unused app images, old packages – never recordings, data or
+backups), **growing the disk** of a container or a virtual machine (only when the storage has enough room; it
+cannot be shrunk back) and **restarting an app** in a container. The helper is still not a command line – it only
+knows these fixed steps. By default your buddy asks before every fix; if you set Proxmox to *On its own* in
+**Passwords and privacy → What your buddy may do**, it fixes things without asking (stopping a machine, going back
+to a snapshot and restarting the computer are always confirmed).
 
 **Home system updates:** the setting (nightly / only on my click) is at the top, the list is split into System,
 Apps and Devices, and after clicking Install a progress bar runs (backup → install → finishing).
