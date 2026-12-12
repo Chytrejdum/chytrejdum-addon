@@ -187,6 +187,21 @@ nese jejich otisky – co neodpovídá, se nespustí. Z internetu se při tom ne
 Pomocník pak odpovídá jen adrese tvého domácího systému; když se ta adresa v síti změní, aplikace ukáže příkaz,
 kterým mu řekneš novou (doporučujeme dát domácímu systému v routeru pevnou adresu).
 
+**Rekuperace (Luftator) – volitelná část (od 0.9.127):** zapneš ji v **Účet a doplňky → Nastavení → Co používám**.
+Nahraješ projekt multizónové regulace od projektanta (tabulka .xlsx) a aplikace z něj vezme klapky a scény.
+U každé scény nastaví klapky (LUFTaTOR Control přes MQTT), ty změříš průtok na vyústkách – **hlasem** (aplikace
+řekne vyústku, ty řekneš číslo) nebo na velké klávesnici v telefonu – a aplikace spočítá úpravu klapek a případně
+výkonu jednotky. Následuje kontrolní měření, dokud není scéna v toleranci. Žádná klapka se nezavře víc než na 85°
+(hranici i přípustnou odchylku nastavíš). Hodnoty projektu jde upravit a celý sešit i s naměřenými hodnotami
+v předávacím protokolu stáhnout. Výpočet běží v domě, bez parťáka a bez kreditů; projekt je uložený zašifrovaně.
+Hlasové rozpoznání potřebuje internet v telefonu, klávesnice ne. **Výkon jednotky** nastaví aplikace sama, když
+v nastavení měření vybereš zařízení, kterým ho aplikace LUFTaTOR dává domácímu systému. Když takové není, jedním
+tlačítkem ho předáš parťákovi: ten ho nastaví v aplikaci LUFTaTOR ručním režimem. Při zaregulování ho potvrdíš
+jednou a platí, **dokud ho sám neukončíš** (stránka Rekuperace to celou dobu připomíná a má tlačítko Ukončit).
+Zápis hotových scén do aplikace LUFTaTOR dělá parťák stejně – stačí mu napsat. Karta **Připojení** ukazuje, jestli
+jsou připojené řídicí moduly z projektu (kolik klapek hlásí a jejich adresu, pokud ji domácí systém zná), MQTT,
+rekuperační jednotka s adresou z aplikace LUFTaTOR a čidla CO₂ s aktuální hodnotou.
+
 **Příkazy v konzoli Proxmoxu (od 0.9.126):** *prohlížet* umí parťák sám – nastavení strojů, disky, protokoly,
 stav služeb (jen příkazy z pevného seznamu, které nic nemění, bez přístupu k heslům a klíčům). *Jiný příkaz*
 (třeba spuštění kontejneru s podrobným výpisem nebo opravu) smí spustit, jen když to povolíš **na Proxmoxu
@@ -398,6 +413,23 @@ minutes while it shows the command) and the command carries their fingerprints �
 not run. Nothing is downloaded from the internet and the key goes nowhere. The helper then answers only to the
 address of your home system; if that address changes, the app shows a command that tells it the new one (we
 recommend a fixed address for the home system in your router).
+
+**Ventilation (Luftator) – an optional part (since 0.9.127):** turn it on in **Account and add-ons → Settings →
+What I use**. Upload the designer's multi-zone control design (.xlsx) and the app takes the dampers and scenes
+from it. For each scene it sets the dampers (LUFTaTOR Control over MQTT), you measure the airflow at the outlets –
+**by voice** (the app says the outlet, you say the number) or on a big keypad on the phone – and the app works
+out the adjustment of the dampers and, if needed, of the unit power. A check measurement follows until the scene
+is within tolerance. No damper closes past 85° (the limit and the allowed deviation are settings). The design
+values can be edited and the whole workbook downloaded with the measured values in the handover protocol. The
+computation runs at home, without the buddy and without credits; the design is stored encrypted. Voice
+recognition needs internet on the phone, the keypad does not. The app sets the **unit power** by itself when you
+pick, in the measuring settings, the device through which the LUFTaTOR app gives it to the home system. If there
+is none, one button hands it to your buddy, who sets it in the LUFTaTOR app in manual mode. During balancing you
+confirm it once and it lasts **until you end it yourself** (the Ventilation page keeps reminding you and has an
+End button). Writing the finished scenes into the LUFTaTOR app is done by your buddy the same way – just ask.
+The **Connections** card shows whether the controllers from the design are connected (how many dampers they
+report and their address, if the home system knows it), MQTT, the ventilation unit with the address from the
+LUFTaTOR app and the CO₂ sensors with their current value.
 
 **Commands in the Proxmox shell (since 0.9.126):** your buddy can *look* by itself – machine settings, disks, logs,
 service state (only commands from a fixed list that change nothing, with no access to passwords and keys).
