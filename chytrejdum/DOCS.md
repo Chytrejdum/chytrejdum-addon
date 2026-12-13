@@ -198,7 +198,8 @@ Hlasové rozpoznání potřebuje internet v telefonu, klávesnice ne. **Výkon j
 v nastavení měření vybereš zařízení, kterým ho aplikace LUFTaTOR dává domácímu systému. Když takové není, jedním
 tlačítkem ho předáš parťákovi: ten ho nastaví v aplikaci LUFTaTOR ručním režimem. Při zaregulování ho potvrdíš
 jednou a platí, **dokud ho sám neukončíš** (stránka Rekuperace to celou dobu připomíná a má tlačítko Ukončit).
-Pojistka pro případ, že na něj zapomeneš: po dvou hodinách, kdy parťák nic nedělá a nikdo neměří, skončí sám.
+Pojistka pro případ, že na něj zapomeneš: po dvou hodinách, kdy parťák nic nedělá a nikdo neměří, skončí sám
+(dobu změníš v Nastavení měření, 15 až 480 minut).
 Zápis hotových scén do aplikace LUFTaTOR dělá parťák stejně – stačí mu napsat. Karta **Připojení** ukazuje, jestli
 jsou připojené řídicí moduly z projektu (kolik klapek hlásí a jejich adresu, pokud ji domácí systém zná), MQTT,
 rekuperační jednotka s adresou z aplikace LUFTaTOR a čidla CO₂ s aktuální hodnotou.
@@ -427,7 +428,7 @@ recognition needs internet on the phone, the keypad does not. The app sets the *
 pick, in the measuring settings, the device through which the LUFTaTOR app gives it to the home system. If there
 is none, one button hands it to your buddy, who sets it in the LUFTaTOR app in manual mode. During balancing you
 confirm it once and it lasts **until you end it yourself** (the Ventilation page keeps reminding you and has an
-End button). As a safeguard it ends by itself after two hours with no buddy activity and no measuring. Writing the finished scenes into the LUFTaTOR app is done by your buddy the same way – just ask.
+End button). As a safeguard it ends by itself after two hours with no buddy activity and no measuring (change the time in the measuring settings, 15 to 480 minutes). Writing the finished scenes into the LUFTaTOR app is done by your buddy the same way – just ask.
 The **Connections** card shows whether the controllers from the design are connected (how many dampers they
 report and their address, if the home system knows it), MQTT, the ventilation unit with the address from the
 LUFTaTOR app and the CO₂ sensors with their current value.
