@@ -202,7 +202,8 @@ Pojistka pro případ, že na něj zapomeneš: po dvou hodinách, kdy parťák n
 (dobu změníš v Nastavení měření, 15 až 480 minut).
 Zápis hotových scén do aplikace LUFTaTOR dělá parťák stejně – stačí mu napsat. Karta **Připojení** ukazuje, jestli
 jsou připojené řídicí moduly z projektu (kolik klapek hlásí a jejich adresu, pokud ji domácí systém zná), MQTT,
-rekuperační jednotka s adresou z aplikace LUFTaTOR a čidla CO₂ s aktuální hodnotou.
+rekuperační jednotka s adresou z aplikace LUFTaTOR a čidla CO₂ s aktuální hodnotou. Karta je vidět hned po zapnutí části,
+ještě před nahráním projektu – tehdy ukáže MQTT s adresou, řídicí moduly, které domácí systém zná, a jednotku.
 
 **Příkazy v konzoli Proxmoxu (od 0.9.126):** *prohlížet* umí parťák sám – nastavení strojů, disky, protokoly,
 stav služeb (jen příkazy z pevného seznamu, které nic nemění, bez přístupu k heslům a klíčům). *Jiný příkaz*
@@ -431,7 +432,9 @@ confirm it once and it lasts **until you end it yourself** (the Ventilation page
 End button). As a safeguard it ends by itself after two hours with no buddy activity and no measuring (change the time in the measuring settings, 15 to 480 minutes). Writing the finished scenes into the LUFTaTOR app is done by your buddy the same way – just ask.
 The **Connections** card shows whether the controllers from the design are connected (how many dampers they
 report and their address, if the home system knows it), MQTT, the ventilation unit with the address from the
-LUFTaTOR app and the CO₂ sensors with their current value.
+LUFTaTOR app and the CO₂ sensors with their current value. The card is there as soon as the part is turned
+on, before a design is uploaded – then it shows MQTT with its address, the controllers the home system knows and
+the unit.
 
 **Commands in the Proxmox shell (since 0.9.126):** your buddy can *look* by itself – machine settings, disks, logs,
 service state (only commands from a fixed list that change nothing, with no access to passwords and keys).
