@@ -88,7 +88,7 @@ Kolik kreditů zbývá, vidíš pořád dole v menu.
   rozhovorem („Máš pro mě tip?“).
 - **Fotky a diktování:** tlačítkem **+** přiložíš až tři fotky (štítek, zapojení, chybová hláška, snímek
   obrazovky). Tlačítkem **Mluvit** zprávu nadiktuješ – řeč na text převádí tvůj prohlížeč nebo telefon.
-  Tlačítkem s reproduktorem zapneš **čtení odpovědí nahlas** – čte nejlepší český hlas, který tvůj telefon má.
+  Tlačítkem s reproduktorem zapneš **čtení nahlas** – parťák říká, co právě dělá, a přečte odpověď nejlepším českým hlasem, který tvůj telefon má.
   Mikrofon pustí prohlížeč jen na adrese s https; na místní adrese diktuj mikrofonem na klávesnici telefonu.
 - **Průběh a navržené odpovědi:** u delší práce vidíš, co parťák právě dělá, a postup zůstane sbalený nad
   odpovědí. Umí i počkat, až něco doběhne (aktualizace, záloha), a pak shrne výsledek. Nad polem pro psaní nabízí
@@ -352,7 +352,7 @@ The credits you have left are always shown at the bottom of the menu.
   improvement based on your devices (the **Do it** button).
 - **Photos and dictation:** the **+** button attaches up to three photos (a label, wiring, an error message,
   a screenshot). The **Speak** button dictates a message – your browser or phone turns speech into text.
-  The speaker button turns on **reading replies aloud** – using the best voice your phone has for the language.
+  The speaker button turns on **reading aloud** – the buddy says what it is doing and reads the reply, using the best voice your phone has.
   The browser only allows the microphone on an https address; on a local address dictate with the microphone on
   your phone keyboard.
 - **Name, gender and character:** name the buddy like a family member (she, he, it) and pick its character.
