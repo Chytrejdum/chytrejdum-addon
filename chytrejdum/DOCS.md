@@ -150,6 +150,22 @@ Při prvním otevření si zaškrtneš, které části chceš používat (zaří
 automatizace, správce domu). Ostatní nebudou v hlavním menu; kdykoli je zapneš v **Účet a doplňky → Nastavení →
 Co používám**. Vypnutá část jen zmizí z menu – doma dál všechno funguje.
 
+### Dočasný účet technika
+
+Nastavuje ti dům technik? Nemusí čerpat tvoje AI kredity. V **Účet a doplňky → Dočasný účet technika** zvol, na
+jak dlouho (2 hodiny až týden), a vytvoř kód. Technik ho zadá ve svém účtu na
+[moje.chytrejdum.cz](https://moje.chytrejdum.cz) v části **Dočasné připojení**.
+
+- Parťák pak běží na účet technika: čerpají se jeho kredity a platí jeho balíček. Aplikace to ukazuje v menu
+  i na stránce Účet.
+- Dům zůstává tvůj. Technik ho ve svém účtu nevidí mezi svými domy a přes účet se do něj nedostane; přístup
+  na dálku a adresa zůstávají podle tvého balíčku.
+- Skončí to samo po zvolené době. Dřív to ukončíš ty (v aplikaci nebo ve svém účtu na webu) i technik –
+  na dálku z webu, kdyby na to u tebe zapomněl.
+- Funguje to i u domu, který ještě k žádnému účtu nepatří. Svůj účet připojíš kdykoli potom.
+- Po skončení parťák běží zase na tvůj účet. Co si parťák pamatoval z rozhovorů s technikem, zůstává
+  u technikova účtu, ne u tvého.
+
 ## Co doplněk smí
 
 - číst a měnit nastavení domácího systému (automatizace, místnosti, ovládací panely, zálohy, aktualizace),
@@ -377,6 +393,22 @@ automatically. It signs in to the home system with its own local account “Par�
 On the first start you tick the parts you want to use (devices, dashboards, cameras, network, automations, house
 manager). The rest stays out of the main menu; turn it on any time in **Account and add-ons → Settings → What I
 use**. A part you turn off only leaves the menu – everything at home keeps working.
+
+#### Temporary technician account
+
+Is a technician setting up your home? They don't have to use your AI credits. In **Account and add-ons →
+Temporary technician account**, choose the duration (2 hours up to a week) and create a code. The technician
+enters it in their account at [moje.chytrejdum.cz](https://moje.chytrejdum.cz) under **Temporary connection**.
+
+- The buddy then runs on the technician's account: their credits are used and their plan applies. The app shows
+  this in the menu and on the Account page.
+- The home stays yours. The technician does not see it among their homes and gets no access to it through the
+  account; remote access and your address follow your own plan.
+- It ends on its own after the chosen time. You can end it earlier (in the app or in your account on the web),
+  and so can the technician – remotely from the web, in case they forgot while at your place.
+- It also works for a home that does not belong to any account yet. You can link your own account any time later.
+- Afterwards the buddy runs on your account again. What the buddy remembered from conversations with the
+  technician stays with the technician's account, not yours.
 
 ### What the add-on can access
 
