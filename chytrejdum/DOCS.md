@@ -88,7 +88,8 @@ Kolik kreditů zbývá, vidíš pořád dole v menu.
   rozhovorem („Máš pro mě tip?“).
 - **Fotky a diktování:** tlačítkem **+** přiložíš až tři fotky (štítek, zapojení, chybová hláška, snímek
   obrazovky). Tlačítkem **Mluvit** zprávu nadiktuješ – řeč na text převádí tvůj prohlížeč nebo telefon.
-  Čtení odpovědí přirozeným hlasem připravujeme.
+  Tlačítkem s reproduktorem zapneš **čtení odpovědí nahlas** – čte nejlepší český hlas, který tvůj telefon má.
+  Mikrofon pustí prohlížeč jen na adrese s https; na místní adrese diktuj mikrofonem na klávesnici telefonu.
 - **Průběh a navržené odpovědi:** u delší práce vidíš, co parťák právě dělá, a postup zůstane sbalený nad
   odpovědí. Umí i počkat, až něco doběhne (aktualizace, záloha), a pak shrne výsledek. Nad polem pro psaní nabízí
   tlačítka s odpověďmi a s tím, co by se ti k hotové věci mohlo hodit dál – ťuknutím je rovnou odešleš.
@@ -210,7 +211,9 @@ U každé scény nastaví klapky (LUFTaTOR Control přes MQTT), ty změříš pr
 výkonu jednotky. Následuje kontrolní měření, dokud není scéna v toleranci. Žádná klapka se nezavře víc než na 85°
 (hranici i přípustnou odchylku nastavíš). Hodnoty projektu jde upravit a celý sešit i s naměřenými hodnotami
 v předávacím protokolu stáhnout. Výpočet běží v domě, bez parťáka a bez kreditů; projekt je uložený zašifrovaně.
-Hlasové rozpoznání potřebuje internet v telefonu, klávesnice ne. **Výkon jednotky** nastaví aplikace sama, když
+Hlasové rozpoznání potřebuje internet v telefonu, klávesnice ne. Na místní adrese bez https prohlížeč mikrofon
+nepustí: aplikace pak vyústky a cílové průtoky jen říká a čísla ťukáš. V Chrome na Androidu jde mikrofon pro
+místní adresu povolit (chrome://flags → „Insecure origins treated as secure“) – návod s adresou je přímo v měření. **Výkon jednotky** nastaví aplikace sama, když
 v nastavení měření vybereš zařízení, kterým ho aplikace LUFTaTOR dává domácímu systému. Když takové není, jedním
 tlačítkem ho předáš parťákovi: ten ho nastaví v aplikaci LUFTaTOR ručním režimem. Při zaregulování ho potvrdíš
 jednou a platí, **dokud ho sám neukončíš** (stránka Rekuperace to celou dobu připomíná a má tlačítko Ukončit).
@@ -349,7 +352,9 @@ The credits you have left are always shown at the bottom of the menu.
   improvement based on your devices (the **Do it** button).
 - **Photos and dictation:** the **+** button attaches up to three photos (a label, wiring, an error message,
   a screenshot). The **Speak** button dictates a message – your browser or phone turns speech into text.
-  Reading replies aloud in a natural voice is coming.
+  The speaker button turns on **reading replies aloud** – using the best voice your phone has for the language.
+  The browser only allows the microphone on an https address; on a local address dictate with the microphone on
+  your phone keyboard.
 - **Name, gender and character:** name the buddy like a family member (she, he, it) and pick its character.
 - **Memory:** within one conversation it knows everything you wrote; start a **New conversation** with the button
   in the header (one also starts after 6 hours without a message and after an add-on restart). Long-term memory
@@ -457,7 +462,10 @@ out the adjustment of the dampers and, if needed, of the unit power. A check mea
 is within tolerance. No damper closes past 85° (the limit and the allowed deviation are settings). The design
 values can be edited and the whole workbook downloaded with the measured values in the handover protocol. The
 computation runs at home, without the buddy and without credits; the design is stored encrypted. Voice
-recognition needs internet on the phone, the keypad does not. The app sets the **unit power** by itself when you
+recognition needs internet on the phone, the keypad does not. On a local address without https the browser
+blocks the microphone: the app then only says the outlets and targets and you type the numbers. Chrome on Android
+can allow the microphone for a local address (chrome://flags → “Insecure origins treated as secure”) – the
+measuring page shows how, with the address. The app sets the **unit power** by itself when you
 pick, in the measuring settings, the device through which the LUFTaTOR app gives it to the home system. If there
 is none, one button hands it to your buddy, who sets it in the LUFTaTOR app in manual mode. During balancing you
 confirm it once and it lasts **until you end it yourself** (the Ventilation page keeps reminding you and has an
