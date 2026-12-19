@@ -105,6 +105,12 @@ Kolik kreditů zbývá, vidíš pořád dole v menu.
 - **Povely hlasem:** jednoduchý povel („zhasni v kuchyni“) vyřídí domácí systém sám – hned, bez internetu
   a bez kreditů. Aby rozuměl i skloňovaným názvům („zapni lampu“), řekni parťákovi „přidej přezdívky pro hlas“:
   doplní k zařízením a místnostem české tvary a nabídne zařízení, která hlasu zatím vystavená nejsou. Jde vrátit.
+- **Hlas doma (od 0.9.137):** řekni parťákovi „zapni hlas doma“. Nainstaluje dva oficiální doplňky domácího
+  systému – Whisper (rozpozná řeč) a Piper (mluví) –, nastaví je na češtinu a zapojí do hlasové linky. Pak můžeš
+  s domem i s parťákem mluvit z aplikace domácího systému v telefonu, z tabletu na zdi nebo z hlasových zařízení;
+  funguje to i na místní adrese, zdarma a bez cloudu. Stahuje se model řeči (pár minut); na slabším počítači
+  trvá rozpoznání věty několik vteřin – parťák nabídne rychlejší model. Vrácení změny obnoví původní nastavení
+  a odinstaluje, co přidal.
 - **Jméno, rod a povaha:** parťáka si pojmenuješ jako člena rodiny (ona, on, ono) a vybereš povahu.
 - **Paměť:** v jednom rozhovoru ví všechno, co jste si napsali; **Nový rozhovor** začneš tlačítkem v hlavičce
   (sám začne i po 6 hodinách bez zprávy a po restartu doplňku). Trvalá paměť jsou krátké poznámky o tom, co máš
@@ -355,6 +361,12 @@ The credits you have left are always shown at the bottom of the menu.
   The speaker button turns on **reading aloud** – the buddy says what it is doing and reads the reply, using the best voice your phone has.
   The browser only allows the microphone on an https address; on a local address dictate with the microphone on
   your phone keyboard.
+- **Speech at home (since 0.9.137):** tell the buddy “turn on speech at home”. It installs two official add-ons of
+  the home system – Whisper (speech-to-text) and Piper (text-to-speech) –, sets them to your language and puts them
+  into the voice pipeline. Then you can talk to the home and to the buddy from the home system's phone app, a wall
+  tablet or voice devices; it works on a local address too, free and without the cloud. A speech model is downloaded
+  (a few minutes); on a weak machine recognising a sentence takes several seconds – the buddy offers a faster model.
+  Reverting restores the previous settings and uninstalls what it added.
 - **Name, gender and character:** name the buddy like a family member (she, he, it) and pick its character.
 - **Memory:** within one conversation it knows everything you wrote; start a **New conversation** with the button
   in the header (one also starts after 6 hours without a message and after an add-on restart). Long-term memory
