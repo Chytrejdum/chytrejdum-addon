@@ -144,8 +144,11 @@ přihlašuje vlastním místním účtem „Parťák – ruční režim“.
   změn v části Čeká na tebe). Návrh platí 30 minut.
 - **Co jde do cloudu:** tvoje zpráva a to, co parťák k úkolu potřebuje (názvy zařízení, stavy). Fotky v chatu,
   fotky dokladů a aktuální snímek kamery, na který se zeptáš, se v cloudu jen přečtou pro tu odpověď a do
-  rozhovoru se neukládají. Doklady, smlouvy, zásoby a hesla zůstávají jen v domě; hesla ani obsah Trezoru
-  parťák nevidí. Záznamy z kamer zůstávají doma.
+  rozhovoru se neukládají. Soubory dokladů, smlouvy a zásoby jsou uložené jen
+  v domě; když se na ně parťáka zeptáš, přečte si jejich údaje (název, obchod, cena, termíny). Mapu domu (místnosti
+  a zařízení) dostává s každou zprávou a podle dotazu si přečte i historii, seznam událostí z kamer (čas, co bylo
+  rozpoznáno), polohu osob nebo zařízení v síti. Videozáznamy z kamer zůstávají doma; hesla z Trezoru parťák
+  nevidí a v nastavení a protokolech je skrýváme. Bez účtu se dům cloudu jen ohlásí (identita, verze, stav).
 
 ## Hlas a jiná AI – kam jdou data
 
@@ -443,8 +446,12 @@ automatically. It signs in to the home system with its own local account “Par�
   Change history under Waiting for you). A proposal is valid for 30 minutes.
 - **What goes to the cloud:** your message and what the buddy needs for the task (device names, states). Photos
   in the chat, photos of documents and the current camera picture you ask about are only read in the cloud for
-  that answer and are not kept in the conversation. Documents, contracts, the pantry and passwords stay at home
-  only; the buddy never sees passwords or the vault's contents. Camera recordings stay at home.
+  that answer and are not kept in the conversation. The files of documents, contracts and the pantry are stored at home
+  only; when you ask the buddy about them it reads their data (title, shop, price, dates). It gets the home map (rooms
+  and devices) with every message and, depending on the question, also reads history, the list of camera events (time,
+  what was recognised), the location of people or devices on the network. Camera video recordings stay at home; the
+  buddy does not see Vault passwords and we mask passwords in settings and logs. Without an account the home only
+  announces itself to the cloud (identity, version, status).
 
 ### Voice and another AI – where the data goes
 
