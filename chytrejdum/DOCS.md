@@ -201,7 +201,9 @@ vybereš v portálu; tunel běží přímo v doplňku (Cloudflare), na routeru n
    [moje.chytrejdum.cz](https://moje.chytrejdum.cz).
 3. Pro plnou funkčnost aktivuj na portálu placenou AI.
 
-Při prvním otevření si zaškrtneš, které části chceš používat (zařízení, ovládací panely, kamery, síť,
+Při prvním otevření se aplikace zeptá, **pro koho dům nastavuješ** – pro sebe, nebo někomu jinému jako technik –
+a ukáže rozdíl mezi oběma účty. Technik pak rovnou připojí svůj dočasný účet (níže) a osobní věci – jméno a povahu
+parťáka a uživatele – nenastavuje; zůstanou na majiteli. Dál si zaškrtneš, které části chceš používat (zařízení, ovládací panely, kamery, síť,
 automatizace, správce domu). Ostatní nebudou v hlavním menu; kdykoli je zapneš v **Účet a doplňky → Nastavení →
 Co používám**. Vypnutá část jen zmizí z menu – doma dál všechno funguje.
 
@@ -218,8 +220,9 @@ jak dlouho (2 hodiny až týden), a vytvoř kód. Technik ho zadá ve svém úč
 - Skončí to samo po zvolené době. Dřív to ukončíš ty (v aplikaci nebo ve svém účtu na webu) i technik –
   na dálku z webu, kdyby na to u tebe zapomněl.
 - Funguje to i u domu, který ještě k žádnému účtu nepatří. Svůj účet připojíš kdykoli potom.
-- Po skončení parťák běží zase na tvůj účet. Co si parťák pamatoval z rozhovorů s technikem, zůstává
-  u technikova účtu, ne u tvého.
+- Po skončení parťák běží zase na tvůj účet. Rozhovory vedené technikem zůstávají u jeho účtu; paměť účtu
+  technika se v cizím domě nepoužívá ani nedoplňuje. Jméno parťáka a uživatele si pak nastavíš sám.
+- Funguje to v doplňku i na naší řídicí jednotce.
 
 ## Co doplněk smí
 
@@ -523,8 +526,11 @@ enters it in their account at [moje.chytrejdum.cz](https://moje.chytrejdum.cz) u
 - It ends on its own after the chosen time. You can end it earlier (in the app or in your account on the web),
   and so can the technician – remotely from the web, in case they forgot while at your place.
 - It also works for a home that does not belong to any account yet. You can link your own account any time later.
-- Afterwards the buddy runs on your account again. What the buddy remembered from conversations with the
-  technician stays with the technician's account, not yours.
+- Afterwards the buddy runs on your account again. Conversations led by the technician stay with their account;
+  the technician's account memory is neither used nor extended in someone else's home. You then set the buddy's
+  name and the users yourself.
+- It works in the add-on and on our control unit. On first open the app asks **who you are setting the home up
+  for** – yourself, or someone else as a technician – and shows the difference between the two accounts.
 
 ### What the add-on can access
 
