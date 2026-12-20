@@ -88,7 +88,7 @@ Kolik kreditů zbývá, vidíš pořád dole v menu.
   rozhovorem („Máš pro mě tip?“).
 - **Fotky a diktování:** tlačítkem **+** přiložíš až tři fotky (štítek, zapojení, chybová hláška, snímek
   obrazovky). Tlačítkem **Mluvit** zprávu nadiktuješ – řeč na text převádí tvůj prohlížeč nebo telefon.
-  Tlačítkem s reproduktorem zapneš **čtení nahlas** – parťák říká, co právě dělá, a přečte odpověď. S balíčkem PRO přirozeným hlasem, jinak nejlepším českým hlasem, který tvůj telefon nebo dům má.
+  Tlačítkem s reproduktorem zapneš **čtení nahlas** – parťák říká, co právě dělá, a přečte odpověď. S balíčkem PRO přirozeným hlasem, jinak nejlepším českým hlasem, který tvůj telefon nebo dům má. Průběh i odpověď čte stejný hlas; pod čtenou odpovědí je tlačítko **Zastavit čtení**.
   Před prvním zapnutím hlasu ti aplikace ukáže, kam data jdou (viz **Hlas a jiná AI – kam jdou data** níže).
   Mikrofon pustí prohlížeč jen na adrese s https; na místní adrese diktuj mikrofonem na klávesnici telefonu.
 - **Průběh a navržené odpovědi:** u delší práce vidíš, co parťák právě dělá, a postup zůstane sbalený nad
@@ -387,7 +387,7 @@ The credits you have left are always shown at the bottom of the menu.
   improvement based on your devices (the **Do it** button).
 - **Photos and dictation:** the **+** button attaches up to three photos (a label, wiring, an error message,
   a screenshot). The **Speak** button dictates a message – your browser or phone turns speech into text.
-  The speaker button turns on **reading aloud** – the buddy says what it is doing and reads the reply. With PRO in a natural voice, otherwise with the best voice your phone or home has.
+  The speaker button turns on **reading aloud** – the buddy says what it is doing and reads the reply. With PRO in a natural voice, otherwise with the best voice your phone or home has. Progress and the reply use the same voice; a **Stop reading** button sits under the reply being read.
   Before you turn voice on for the first time the app shows where the data goes (see **Voice and another AI – where the data goes** below).
   The browser only allows the microphone on an https address; on a local address dictate with the microphone on
   your phone keyboard.
