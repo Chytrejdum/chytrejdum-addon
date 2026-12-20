@@ -159,7 +159,7 @@ přihlašuje vlastním místním účtem „Parťák – ruční režim“.
 
 ### Napojení jiné AI (konektor MCP)
 
-Jen s balíčkem **PRO** a běžící **adresou na dálku**. V **Účet a doplňky → Napojení jiné AI** si přečti rozpis,
+**V doplňku zatím není** – adresa na dálku tu vede celá do domácího systému, takže se cizí AI k aplikaci nedostane; konektor funguje na naší řídicí jednotce. Tam platí: jen s balíčkem **PRO** a běžící **adresou na dálku**. V **Účet a doplňky → Napojení jiné AI** si přečti rozpis,
 zaškrtni souhlas a zapni konektor. Dostaneš odkaz, který vložíš do své AI jako vlastní konektor (vzdálený server
 MCP); přihlášení se nevyplňuje.
 
@@ -174,6 +174,22 @@ MCP); přihlášení se nevyplňuje.
 - **Rizika:** odkaz funguje jako klíč k domu – kdo ho získá, může dům ovládat ve stejném rozsahu. Nikomu ho
   neposílej; když si nejsi jistý, dej **Vyměnit odkaz za nový** nebo konektor vypni. Jiná AI se může splést nebo
   ji může zmást text, který někde přečte. Co jí dům vrátí, zůstává u jejího poskytovatele podle jeho podmínek.
+
+## Přístup na dálku (PRO)
+
+S balíčkem **PRO** (nebo když ti adresu přidělíme ručně) dostane dům adresu `<název>.chytrej-dum.cz`. Název si
+vybereš v portálu; tunel běží přímo v doplňku (Cloudflare), na routeru nic neotevíráš.
+
+- Adresa vede do tvého **domácího systému**: přihlásíš se jako doma a aplikaci Chytrej dům najdeš v jeho panelu.
+- Přihlašovací stránka je tím vidět z internetu. Tunel se proto spustí až po dvou krocích, které ukáže
+  **Účet a doplňky → Přístup na dálku**:
+  1. **Domácí systém musí tunelu věřit** – na kliknutí doplníme do `configuration.yaml` oddíl `http`
+     (`use_x_forwarded_for` a `trusted_proxies` pro 127.0.0.1) a restartujeme ho. Původní soubor zůstane vedle
+     jako `configuration.yaml.chytrejdum-zaloha`. Máš-li už vlastní oddíl `http`, neměníme ho – ukážeme řádky
+     k doplnění.
+  2. **Každý, kdo se přihlašuje heslem, má dvoufázové ověření** (profil uživatele → Zabezpečení). Dokud ho
+     někdo nemá, tunel stojí; když ho někdo vypne, tunel se do pár minut zastaví.
+- Bez PRO adresa zůstává tvoje, jen nevede nikam. Dům doma funguje dál.
 
 ## První spuštění
 
@@ -442,7 +458,7 @@ automatically. It signs in to the home system with its own local account “Par�
 
 #### Connecting another AI (MCP connector)
 
-Only with **PRO** and a running **remote address**. In **Account and add-ons → Connect another AI** read the
+**Not in the add-on yet** – here the remote address leads entirely to the home system, so another AI cannot reach the app; the connector works on our control unit. There: only with **PRO** and a running **remote address**. In **Account and add-ons → Connect another AI** read the
 breakdown, tick the consent and turn the connector on. You get a link to paste into your AI as a custom connector
 (remote MCP server); leave sign-in empty.
 
@@ -458,6 +474,23 @@ breakdown, tick the consent and turn the connector on. You get a link to paste i
   not send it to anyone; if unsure, use **Replace the link with a new one** or turn the connector off. Another AI
   can make mistakes or be misled by text it reads somewhere. What the home returns to it stays with its provider
   under that provider's terms.
+
+### Remote access (PRO)
+
+With **PRO** (or when we assign an address to you by hand) the home gets the address `<name>.chytrej-dum.cz`.
+You pick the name in the portal; the tunnel runs inside the add-on (Cloudflare), nothing is opened on the router.
+
+- The address leads to your **home system**: you sign in as at home and find the Chytrej dům app in its panel.
+- The sign-in page thus becomes visible from the internet, so the tunnel starts only after two steps shown in
+  **Account and add-ons → Remote access**:
+  1. **The home system must trust the tunnel** – on a click we add an `http` section to `configuration.yaml`
+     (`use_x_forwarded_for` and `trusted_proxies` for 127.0.0.1) and restart it. The original file stays next to it
+     as `configuration.yaml.chytrejdum-zaloha`. If you already have an `http` section we do not change it – we show
+     the lines to add.
+  2. **Everyone who signs in with a password has two-factor authentication** (user profile → Security). Until
+     then the tunnel stays off; if someone turns it off, the tunnel stops within minutes.
+- Without PRO the address stays yours but leads nowhere. The home keeps working locally.
+- Connecting another AI (the MCP connector) is not available in the add-on yet.
 
 ### First start
 
