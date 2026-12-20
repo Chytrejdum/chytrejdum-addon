@@ -88,7 +88,8 @@ Kolik kreditů zbývá, vidíš pořád dole v menu.
   rozhovorem („Máš pro mě tip?“).
 - **Fotky a diktování:** tlačítkem **+** přiložíš až tři fotky (štítek, zapojení, chybová hláška, snímek
   obrazovky). Tlačítkem **Mluvit** zprávu nadiktuješ – řeč na text převádí tvůj prohlížeč nebo telefon.
-  Tlačítkem s reproduktorem zapneš **čtení nahlas** – parťák říká, co právě dělá, a přečte odpověď nejlepším českým hlasem, který tvůj telefon má.
+  Tlačítkem s reproduktorem zapneš **čtení nahlas** – parťák říká, co právě dělá, a přečte odpověď. S balíčkem PRO přirozeným hlasem, jinak nejlepším českým hlasem, který tvůj telefon nebo dům má.
+  Před prvním zapnutím hlasu ti aplikace ukáže, kam data jdou (viz **Hlas a jiná AI – kam jdou data** níže).
   Mikrofon pustí prohlížeč jen na adrese s https; na místní adrese diktuj mikrofonem na klávesnici telefonu.
 - **Průběh a navržené odpovědi:** u delší práce vidíš, co parťák právě dělá, a postup zůstane sbalený nad
   odpovědí. Umí i počkat, až něco doběhne (aktualizace, záloha), a pak shrne výsledek. Nad polem pro psaní nabízí
@@ -145,6 +146,34 @@ přihlašuje vlastním místním účtem „Parťák – ruční režim“.
   fotky dokladů a aktuální snímek kamery, na který se zeptáš, se v cloudu jen přečtou pro tu odpověď a do
   rozhovoru se neukládají. Doklady, smlouvy, zásoby a hesla zůstávají jen v domě; hesla ani obsah Trezoru
   parťák nevidí. Záznamy z kamer zůstávají doma.
+
+## Hlas a jiná AI – kam jdou data
+
+| Co | Kam to jde | Proč |
+|---|---|---|
+| **Mluvení na parťáka** (mikrofon) | Řeč na text převádí tvůj prohlížeč. Chrome a většina telefonů k tomu posílá zvuk svému výrobci (Google, Apple). K nám zvuk nejde. | Dobré rozpoznání řeči potřebuje velké modely, které domácí počítač dost rychle neutáhne. |
+| **Čtení nahlas přirozeným hlasem** (PRO) | Větu k přečtení posílá dům **přímo** službě Google Cloud Text-to-Speech v EU. Náš cloud vydá jen dočasnou propustku (platí nejvýš hodinu), text ani zvuk nevidí – dozví se jen počet přečtených znaků. Čtení stojí AI kredity, asi 1 kredit za 330 znaků. | Přirozený český hlas zatím doma v téhle kvalitě vyrobit nejde. |
+| **Čtení nahlas bez PRO nebo bez internetu** | Hlas telefonu, nebo převod textu na řeč v domě. | Funguje vždy, zní strojověji. |
+| **Hlas doma** („zapni hlas doma“) | Nic neodchází – řeč pro Assist zpracuje dům (Whisper a Piper). | Pro ty, kdo chtějí všechno doma; hlas je méně přirozený. |
+| **Napojení jiné AI** (PRO, konektor MCP) | Tvoje AI se připojí z internetu přes adresu na dálku (tunel Cloudflare). Vidí to, co jí dům vrátí; data pak zpracovává její poskytovatel. Náš cloud v cestě není. | Zapínáš to sám, když chceš dům ovládat z AI, kterou už používáš. |
+
+### Napojení jiné AI (konektor MCP)
+
+Jen s balíčkem **PRO** a běžící **adresou na dálku**. V **Účet a doplňky → Napojení jiné AI** si přečti rozpis,
+zaškrtni souhlas a zapni konektor. Dostaneš odkaz, který vložíš do své AI jako vlastní konektor (vzdálený server
+MCP); přihlášení se nevyplňuje.
+
+- **Co AI smí:** číst stav domu (místnosti, zařízení, historie, automatizace, úkoly, nákupní seznam), ovládat
+  zařízení, spouštět a upravovat automatizace a scény, spravovat úkoly a nákup. Každá změna je v Historii změn
+  a jde vrátit.
+- **Co jen připraví:** mazání a zásahy do zámků, alarmu a vrat. Potvrzuješ je ty v aplikaci (Historie změn →
+  Čeká na tebe).
+- **Kam se nedostane:** hesla a trezor, kamery a záznamy, doklady a soubory, síť a router, správa systému,
+  Proxmox, instalace a aktualizace.
+- **Co smí parťák** platí i pro jinou AI – co máš vypnuté, je vypnuté i pro ni.
+- **Rizika:** odkaz funguje jako klíč k domu – kdo ho získá, může dům ovládat ve stejném rozsahu. Nikomu ho
+  neposílej; když si nejsi jistý, dej **Vyměnit odkaz za nový** nebo konektor vypni. Jiná AI se může splést nebo
+  ji může zmást text, který někde přečte. Co jí dům vrátí, zůstává u jejího poskytovatele podle jeho podmínek.
 
 ## První spuštění
 
@@ -358,7 +387,8 @@ The credits you have left are always shown at the bottom of the menu.
   improvement based on your devices (the **Do it** button).
 - **Photos and dictation:** the **+** button attaches up to three photos (a label, wiring, an error message,
   a screenshot). The **Speak** button dictates a message – your browser or phone turns speech into text.
-  The speaker button turns on **reading aloud** – the buddy says what it is doing and reads the reply, using the best voice your phone has.
+  The speaker button turns on **reading aloud** – the buddy says what it is doing and reads the reply. With PRO in a natural voice, otherwise with the best voice your phone or home has.
+  Before you turn voice on for the first time the app shows where the data goes (see **Voice and another AI – where the data goes** below).
   The browser only allows the microphone on an https address; on a local address dictate with the microphone on
   your phone keyboard.
 - **Speech at home (since 0.9.137):** tell the buddy “turn on speech at home”. It installs two official add-ons of
@@ -399,6 +429,35 @@ automatically. It signs in to the home system with its own local account “Par�
   in the chat, photos of documents and the current camera picture you ask about are only read in the cloud for
   that answer and are not kept in the conversation. Documents, contracts, the pantry and passwords stay at home
   only; the buddy never sees passwords or the vault's contents. Camera recordings stay at home.
+
+### Voice and another AI – where the data goes
+
+| What | Where it goes | Why |
+|---|---|---|
+| **Talking to the buddy** (microphone) | Your browser turns speech into text. Chrome and most phones send the audio to their maker (Google, Apple). No audio comes to us. | Good speech recognition needs large models that a home computer cannot run fast enough. |
+| **Reading aloud in a natural voice** (PRO) | Your home sends the sentence **directly** to Google Cloud Text-to-Speech in the EU. Our cloud only issues a temporary pass (valid for at most an hour) and sees neither the text nor the audio – only the number of characters read. Reading costs AI credits, about 1 credit per 330 characters. | A natural voice of this quality cannot yet be produced at home. |
+| **Reading aloud without PRO or internet** | The phone's own voice, or text-to-speech at home. | Always works, sounds more robotic. |
+| **Voice at home** ("zapni hlas doma") | Nothing leaves – speech for Assist is processed at home (Whisper and Piper). | For those who want everything at home; the voice is less natural. |
+| **Connecting another AI** (PRO, MCP connector) | Your AI connects from the internet through the remote address (a Cloudflare tunnel). It sees what the home returns to it; its provider then processes that data. Our cloud is not in the path. | You turn it on yourself when you want to control the home from an AI you already use. |
+
+#### Connecting another AI (MCP connector)
+
+Only with **PRO** and a running **remote address**. In **Account and add-ons → Connect another AI** read the
+breakdown, tick the consent and turn the connector on. You get a link to paste into your AI as a custom connector
+(remote MCP server); leave sign-in empty.
+
+- **What the AI may do:** read the state of the home (rooms, devices, history, automations, tasks, shopping
+  list), control devices, run and edit automations and scenes, manage tasks and shopping. Every change is in
+  Change history and can be reverted.
+- **What it only prepares:** deleting, and anything touching locks, the alarm and gates. You confirm those in the
+  app (Change history → Waiting for you).
+- **What it cannot reach:** passwords and the vault, cameras and recordings, documents and files, the network and
+  router, system administration, Proxmox, installs and updates.
+- **What the buddy may do** applies to another AI too – what you turned off is off for it as well.
+- **Risks:** the link works like a key to the home – whoever gets it can control the home to the same extent. Do
+  not send it to anyone; if unsure, use **Replace the link with a new one** or turn the connector off. Another AI
+  can make mistakes or be misled by text it reads somewhere. What the home returns to it stays with its provider
+  under that provider's terms.
 
 ### First start
 
