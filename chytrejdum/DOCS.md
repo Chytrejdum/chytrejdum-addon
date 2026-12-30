@@ -110,10 +110,19 @@ Kolik kreditů zbývá, vidíš pořád dole v menu.
 - **Povely hlasem:** jednoduchý povel („zhasni v kuchyni“) vyřídí domácí systém sám – hned, bez internetu
   a bez kreditů. Aby rozuměl i skloňovaným názvům („zapni lampu“), řekni parťákovi „přidej přezdívky pro hlas“:
   doplní k zařízením a místnostem české tvary a nabídne zařízení, která hlasu zatím vystavená nejsou. Jde vrátit.
+- **Odemykání hlasem:** zámky a vrata jde otevřít hlasem jen po tvém povolení, každé zvlášť – **Hesla a soukromí → Co
+  smí parťák → Odemykání hlasem**. Na začátku není povolené nic: hlasové zařízení nepozná, kdo mluví (dítě, návštěva,
+  někdo za otevřeným oknem). Zamknout a zavřít jde vždycky, alarm hlasem vypnout nejde.
+- **Vlastní AI místo kreditů:** doplněk funguje i bez AI kreditů a bez účtu – odpovídá základní parťák, nebo AI,
+  kterou sis přidal(a) do domácího systému (Ollama na výkonnějším počítači zdarma a bez internetu; OpenAI, Google
+  Gemini, Anthropic nebo OpenRouter s vlastním klíčem). Vybereš ji v **Účet a doplňky → Vlastní AI**. Ovládá zařízení
+  vystavená hlasu a odpovídá na otázky; automatizace, panely, fotky a řešení potíží dělá náš parťák s kredity. Neplatí
+  pro ni Historie změn, proto neodpovídá, dokud jsou hlasu vystavené zámky nebo vrata, které nemáš povolené otevírat
+  hlasem (aplikace je nabídne skrýt).
 - **Hlas doma (od 0.9.137):** řekni parťákovi „zapni hlas doma“. Nainstaluje dva oficiální doplňky domácího
   systému – Whisper (rozpozná řeč) a Piper (mluví) –, nastaví je na češtinu a zapojí do hlasové linky. Pak můžeš
   s domem i s parťákem mluvit z aplikace domácího systému v telefonu, z tabletu na zdi nebo z hlasových zařízení;
-  funguje to i na místní adrese, zdarma a bez cloudu. Stahuje se model řeči (pár minut); na slabším počítači
+  funguje to i na místní adrese a zdarma, zvuk dům neopustí (složitější přání jde parťákovi jako text). Stahuje se model řeči (pár minut); na slabším počítači
   trvá rozpoznání věty několik vteřin – parťák nabídne rychlejší model. Vrácení změny obnoví původní nastavení
   a odinstaluje, co přidal.
 - **Jméno, rod a povaha:** parťáka si pojmenuješ jako člena rodiny (ona, on, ono) a vybereš povahu.
@@ -171,10 +180,10 @@ přihlašuje vlastním místním účtem „Parťák – ruční režim“.
 
 | Co | Kam to jde | Proč |
 |---|---|---|
-| **Mluvení na parťáka** (mikrofon) | Řeč na text převádí tvůj prohlížeč. Chrome a většina telefonů k tomu posílá zvuk svému výrobci (Google, Apple). K nám zvuk nejde. | Dobré rozpoznání řeči potřebuje velké modely, které domácí počítač dost rychle neutáhne. |
-| **Čtení nahlas přirozeným hlasem** (PRO) | Větu k přečtení posílá dům **přímo** službě Google Cloud Text-to-Speech v EU. Náš cloud vydá jen dočasnou propustku (platí nejvýš hodinu), text ani zvuk nevidí – dozví se jen počet přečtených znaků. Čtení stojí AI kredity, asi 1 kredit za 330 znaků. | Přirozený český hlas zatím doma v téhle kvalitě vyrobit nejde. |
+| **Mluvení na parťáka** (mikrofon) | Řeč na text převádí tvůj prohlížeč. Chrome a většina telefonů k tomu posílá zvuk svému výrobci (Google, Apple). K nám zvuk nejde. | Velké modely výrobců rozumí česky rychleji a přesněji než domácí počítač. |
+| **Čtení nahlas přirozeným hlasem** (PRO) | Větu k přečtení posílá dům **přímo** službě Google Cloud Text-to-Speech v EU. Náš cloud vydá jen propustku na čtvrt hodiny a dozví se počet přečtených znaků, větu mu znovu neposíláme. Google při tom vidí i internetovou adresu (IP) domácnosti, jméno ani účet ne; text ani zvuk si podle své dokumentace neukládá. Čtení stojí AI kredity, asi 1 kredit za 330 znaků. | Zní přirozeněji než hlasy, které utáhne domácí počítač. |
 | **Čtení nahlas bez PRO nebo bez internetu** | Hlas telefonu, nebo převod textu na řeč v domě. | Funguje vždy, zní strojověji. |
-| **Hlas doma** („zapni hlas doma“) | Nic neodchází – řeč pro Assist zpracuje dům (Whisper a Piper). | Pro ty, kdo chtějí všechno doma; hlas je méně přirozený. |
+| **Hlas doma** („zapni hlas doma“) | Zvuk neodchází – řeč pro Assist zpracuje dům (Whisper a Piper). Jednoduchý povel vyřídí sám, složitější přání jde parťákovi do cloudu jako text. | Pro ty, kdo chtějí všechno doma; hlas je méně přirozený. |
 | **Napojení jiné AI** (PRO, konektor MCP) | Tvoje AI se připojí z internetu přes adresu na dálku (tunel Cloudflare). Vidí to, co jí dům vrátí; data pak zpracovává její poskytovatel. Náš cloud v cestě není. | Zapínáš to sám, když chceš dům ovládat z AI, kterou už používáš. |
 
 ### Napojení jiné AI (konektor MCP)
@@ -434,10 +443,20 @@ The credits you have left are always shown at the bottom of the menu.
   Before you turn voice on for the first time the app shows where the data goes (see **Voice and another AI – where the data goes** below).
   The browser only allows the microphone on an https address; on a local address dictate with the microphone on
   your phone keyboard.
+- **Your own AI instead of credits:** the add-on works without AI credits and without an account – the basic buddy
+  answers, or an AI you added to the home system (Ollama on a stronger computer, free and offline; OpenAI, Google Gemini,
+  Anthropic or OpenRouter with your own key). Pick it in **Account and add-ons → Your own AI**. It controls devices
+  exposed to voice and answers questions; automations, dashboards, photos and troubleshooting stay with our buddy and
+  credits. Change history does not cover it, so it does not answer while locks or gates you have not allowed to be opened
+  by voice are exposed to it (the app offers to hide them).
+- **Unlocking by voice:** locks and gates open by voice only after you allow it, one by one – **Passwords and privacy →
+  What the buddy may do → Unlocking by voice**. Nothing is allowed at first: a voice device cannot tell who is speaking.
+  Locking and closing always works; the alarm cannot be switched off by voice.
 - **Speech at home (since 0.9.137):** tell the buddy “turn on speech at home”. It installs two official add-ons of
   the home system – Whisper (speech-to-text) and Piper (text-to-speech) –, sets them to your language and puts them
   into the voice pipeline. Then you can talk to the home and to the buddy from the home system's phone app, a wall
-  tablet or voice devices; it works on a local address too, free and without the cloud. A speech model is downloaded
+  tablet or voice devices; it works on a local address too and is free, the audio never leaves the home (a more
+  complex wish goes to the buddy as text). A speech model is downloaded
   (a few minutes); on a weak machine recognising a sentence takes several seconds – the buddy offers a faster model.
   Reverting restores the previous settings and uninstalls what it added.
 - **Name, gender and character:** name the buddy like a family member (she, he, it) and pick its character.
@@ -494,10 +513,10 @@ automatically. It signs in to the home system with its own local account “Par�
 
 | What | Where it goes | Why |
 |---|---|---|
-| **Talking to the buddy** (microphone) | Your browser turns speech into text. Chrome and most phones send the audio to their maker (Google, Apple). No audio comes to us. | Good speech recognition needs large models that a home computer cannot run fast enough. |
-| **Reading aloud in a natural voice** (PRO) | Your home sends the sentence **directly** to Google Cloud Text-to-Speech in the EU. Our cloud only issues a temporary pass (valid for at most an hour) and sees neither the text nor the audio – only the number of characters read. Reading costs AI credits, about 1 credit per 330 characters. | A natural voice of this quality cannot yet be produced at home. |
+| **Talking to the buddy** (microphone) | Your browser turns speech into text. Chrome and most phones send the audio to their maker (Google, Apple). No audio comes to us. | The makers' large models understand speech faster and more accurately than a home computer. |
+| **Reading aloud in a natural voice** (PRO) | Your home sends the sentence **directly** to Google Cloud Text-to-Speech in the EU. Our cloud only issues a temporary pass (valid for a quarter of an hour) and learns the number of characters read; the sentence is not sent to it again. Google also sees the home's internet (IP) address, but not your name or account; according to its documentation it does not store the text or the audio. Reading costs AI credits, about 1 credit per 330 characters. | Sounds more natural than the voices a home computer can run. |
 | **Reading aloud without PRO or internet** | The phone's own voice, or text-to-speech at home. | Always works, sounds more robotic. |
-| **Voice at home** ("zapni hlas doma") | Nothing leaves – speech for Assist is processed at home (Whisper and Piper). | For those who want everything at home; the voice is less natural. |
+| **Voice at home** ("zapni hlas doma") | The audio stays – speech for Assist is processed at home (Whisper and Piper). The home handles simple commands itself; a more complex wish goes to the buddy in the cloud as text. | For those who want everything at home; the voice is less natural. |
 | **Connecting another AI** (PRO, MCP connector) | Your AI connects from the internet through the remote address (a Cloudflare tunnel). It sees what the home returns to it; its provider then processes that data. Our cloud is not in the path. | You turn it on yourself when you want to control the home from an AI you already use. |
 
 #### Connecting another AI (MCP connector)
