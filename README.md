@@ -6,7 +6,7 @@ Parťák, který ti chytrou domácnost nastaví podle toho, co mu napíšeš. M�
 
 > „Rozsviť v noci tlumeně chodbu, když se otevřou dveře.“
 
-Parťák najde správná zařízení, udělá zálohu, vytvoří automatizaci a ukáže ti, co změnil. Každou změnu jde vrátit.
+Parťák najde správná zařízení, udělá zálohu, vytvoří automatizaci a ukáže ti, co změnil. Vrátit to jde v Historii změn.
 
 K tomu přidá do postranního panelu aplikaci, kde máš celý dům na pár přehledných stránkách.
 
@@ -66,10 +66,13 @@ Aktuální ceny jsou na [chytrejdum.cz](https://www.chytrejdum.cz).
 
 ## Bezpečí a soukromí
 
-- **Každá změna jde vrátit.** Před změnou se dělá záloha a zápis do historie.
-- **Rizikové věci jen s tvým potvrzením** – síť, zámky, alarm, návrat k záloze. Co smí parťák sám, si nastavíš po oblastech.
+- **Změny jdou vrátit.** Co parťák udělá běžnými nástroji, vrátíš v Historii změn, i bez internetu. Výjimka je ruční režim
+  na cizí stránce, příkaz v konzoli Proxmoxu a to, co už proběhlo (odeslaná zpráva, otevřená vrata).
+- **Zámky, alarm, vrata, síť a systém čekají na tvoje potvrzení.** Co smí parťák sám, si nastavíš po oblastech.
+- **Parťák je umělá inteligence** a může se splést – důležité informace si ověř.
 - **Dům funguje bez cloudu.** Zálohy, obnova i vrácení změn běží lokálně.
-- **Víš, co odchází ven.** Stránka Hesla a soukromí ukazuje, kam jdou zálohy, záznamy z kamer a rozhovory s parťákem.
+- **Víš, co odchází ven.** Stránka Hesla a soukromí ukazuje, kam jdou zálohy, snímky z kamer a rozhovory s parťákem.
+  Podrobně v [zásadách zpracování osobních údajů](https://www.chytrejdum.cz/soukromi/).
 - Doplněk potřebuje rozsáhlá oprávnění (správa doplňků, záloh a nastavení). Přesný seznam a důvody jsou
   v [dokumentaci](chytrejdum/DOCS.md#co-doplněk-smí).
 
@@ -90,7 +93,7 @@ A buddy that sets up your smart home from what you tell it. No YAML, no hunting 
 > "Dim the hallway light at night when the door opens."
 
 The buddy finds the right devices, makes a backup, creates the automation and shows you what it changed.
-Every change can be reverted.
+You can revert it in Change history.
 
 It also adds an app to the sidebar with your whole home on a few clear pages.
 
@@ -153,12 +156,15 @@ Current prices are at [chytrejdum.cz/en](https://www.chytrejdum.cz/en/).
 
 ### Safety and privacy
 
-- **Every change can be reverted.** A backup and a history entry are made before each change.
-- **Risky actions need your confirmation** – network, locks, alarm, restoring a backup. You set what the buddy
-  may do on its own, area by area.
+- **Changes can be reverted.** What the buddy does with the standard tools can be undone in Change history, even offline.
+  The exceptions are manual mode on another device's page, a Proxmox console command and things that already happened
+  (a sent message, an opened gate).
+- **Locks, alarm, gates, network and system wait for your confirmation.** You set what the buddy may do on its own, area
+  by area.
+- **The buddy is an artificial intelligence** and can make mistakes – check anything important.
 - **Your home works without the cloud.** Backups, restore and reverting run locally.
-- **You know what leaves your home.** The Passwords and privacy page shows where backups, camera recordings and
-  conversations with the buddy go.
+- **You know what leaves your home.** The Passwords and privacy page shows where backups, camera stills and
+  conversations with the buddy go. Details are in the [privacy policy](https://www.chytrejdum.cz/en/privacy/).
 - The add-on needs broad permissions (managing add-ons, backups and settings). The exact list and the reasons
   are in the [documentation](chytrejdum/DOCS.md#what-the-add-on-can-access).
 

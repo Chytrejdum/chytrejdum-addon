@@ -8,8 +8,10 @@ Tvůj parťák pro chytrou domácnost. Napíšeš mu obyčejnou češtinou, co c
 „rozsviť v noci tlumeně chodbu, když se otevřou dveře“ – a on to v domácím systému nastaví: automatizace,
 místnosti, ovládací panely, kamery, Zigbee i doplňky. Nemusíš znát YAML ani názvy entit.
 
-K tomu dostaneš aplikaci v postranním panelu, kde je celý dům přehledně na pár stránkách – a každá změna je
-zapsaná a jde vrátit.
+K tomu dostaneš aplikaci v postranním panelu, kde je celý dům přehledně na pár stránkách – a změny jsou zapsané
+v Historii změn, kde jdou vrátit.
+
+Parťák je umělá inteligence, ne člověk, a může se splést – důležité informace si ověř.
 
 ## Co najdeš v panelu Chytrej dům
 
@@ -35,7 +37,7 @@ zapsaná a jde vrátit.
   s filtrem nahoře a se štítky u aktualizací a restartů; tlačítko **Vrátit** nebo **Obnovit ze zálohy**.
 - **Hesla a soukromí** – šifrovaný **Trezor hesel** (kamery, zařízení, router, účty; klíč je jen v domě),
   přehled **Kam odcházejí tvá data** a posuvníky **Co smí parťák**.
-- **Síť** – Správce sítě pro router MikroTik (Wi-Fi, zařízení v síti, doporučený firewall; každá změna jde
+- **Síť** – Správce sítě pro router MikroTik (Wi-Fi, zařízení v síti, doporučený firewall; změny jdou
   vrátit) a průvodce nastavením pro routery jiných značek.
 - **Systém** – počítač a virtuální stroje, aktualizace, zálohy se šifrováním a obnovou, externí úložiště
   (USB, NAS, Google Drive, OneDrive), údržba, Zigbee a UPS.
@@ -137,20 +139,33 @@ přihlašuje vlastním místním účtem „Parťák – ruční režim“.
   **Smí sám** / **Jen s potvrzením** / **Nesmí**. Hlídá to doplněk sám, parťák to obejít nemůže.
   Od verze 0.9.104 mají **zámky, alarm, vrata a brány** a **nastavení kamerového záznamu** vlastní přepínač s výchozí
   volbou Jen s potvrzením; vrácení změny se řídí oblastí, do které původní změna patří.
-  - *Smí sám* = změnu udělá bez ptaní, i riskantní (třeba odemknout nebo otevřít vrata) – vždy po záloze,
-    zapíše ji do Historie změn a jde vrátit.
-  - Ve výchozím nastavení mají síť, systém a Proxmox *Jen s potvrzením*, ostatní *Smí sám*.
+  - *Smí sám* = změnu udělá bez ptaní, i riskantní (třeba odemknout nebo otevřít vrata), a zapíše ji do
+    Historie změn.
+  - Ve výchozím nastavení mají síť, systém, Proxmox, zámky/alarm/vrata a kamerový záznam *Jen s potvrzením*,
+    ostatní *Smí sám*.
   - Změnu připojení k internetu, názvu nebo hesla Wi-Fi, návrat ke starší záloze, odebrání integrace a vypnutí
     nebo restart virtuálního stroje potvrzuješ **vždy**.
+  - **Vrátit** v Historii změn jdou změny udělané běžnými nástroji, i bez internetu. Automaticky vrátit nejde to, co
+    parťák udělá v ručním režimu na cizí stránce, příkazem v konzoli Proxmoxu, ani to, co už proběhlo (odeslaná
+    zpráva, otevřená vrata).
 - **Potvrzení v rozhovoru:** co čeká na tvůj souhlas, potvrdíš tlačítkem přímo pod odpovědí (nebo v Historii
   změn v části Čeká na tebe). Návrh platí 30 minut.
 - **Co jde do cloudu:** tvoje zpráva a to, co parťák k úkolu potřebuje (názvy zařízení, stavy). Fotky v chatu,
   fotky dokladů a aktuální snímek kamery, na který se zeptáš, se v cloudu jen přečtou pro tu odpověď a do
-  rozhovoru se neukládají. Soubory dokladů, smlouvy a zásoby jsou uložené jen
+  rozhovoru se neukládají. Odpověď tvoří umělá inteligence Claude od společnosti Anthropic (USA) – dostane, co si
+  parťák přečte, podle svých podmínek na tom netrénuje a data maže do 30 dnů, při podezření na zneužití je může držet
+  až 2 roky. Soubory dokladů, smlouvy a zásoby jsou uložené jen
   v domě; když se na ně parťáka zeptáš, přečte si jejich údaje (název, obchod, cena, termíny). Mapu domu (místnosti
   a zařízení) dostává s každou zprávou a podle dotazu si přečte i historii, seznam událostí z kamer (čas, co bylo
   rozpoznáno), polohu osob nebo zařízení v síti. Videozáznamy z kamer zůstávají doma; hesla z Trezoru parťák
   nevidí a v nastavení a protokolech je skrýváme. Bez účtu se dům cloudu jen ohlásí (identita, verze, stav).
+- **Přístup na dálku (PRO)** jde přes Cloudflare. Spojení je šifrované z telefonu do Cloudflare a z Cloudflare domů,
+  Cloudflare ho ale po cestě technicky dešifruje – procházejí přes něj i obrazy z kamer a přihlášení. Kdo to nechce,
+  nechá přístup na dálku vypnutý.
+- **Lidé u tebe doma:** parťák může podle otázky číst polohu telefonů a osob, události z kamer a jména rozpoznaných
+  obličejů. Řekni o tom všem, kdo u tebe žijí. Kamera má zabírat jen tvůj pozemek a rozpoznávání obličejů zapínej jen
+  pro lidi, kteří s tím souhlasí (u dítěte rodič).
+- Podrobně: [zásady zpracování osobních údajů](https://www.chytrejdum.cz/soukromi/).
 
 ## Hlas a jiná AI – kam jdou data
 
@@ -330,8 +345,10 @@ Your smart home buddy. Tell it in plain words what you want – for example
 "dim the hallway lights at night when the door opens" – and it sets it up in your home system: automations,
 rooms, dashboards, cameras, Zigbee and add-ons. No YAML or entity names needed.
 
-You also get an app in the sidebar that shows the whole home on a few clear pages – and every change is
-recorded and can be undone.
+You also get an app in the sidebar that shows the whole home on a few clear pages – and changes are recorded in
+Change history, where they can be undone.
+
+The buddy is an artificial intelligence, not a person, and can make mistakes – check anything important.
 
 ### What's in the Chytrej dům panel
 
@@ -359,7 +376,7 @@ recorded and can be undone.
 - **Passwords and privacy** – the encrypted **Password vault** (cameras, devices, router, accounts; the key stays
   at home), the **Where your data goes** overview and the **What the buddy may do** sliders.
 - **Network** – the network manager for a MikroTik router (Wi-Fi, devices on the network, recommended firewall;
-  every change can be undone) and a setup guide for routers of other brands.
+  changes can be undone) and a setup guide for routers of other brands.
 - **System** – the computer and virtual machines, updates, backups with encryption and restore, external storage
   (USB, NAS, Google Drive, OneDrive), maintenance, Zigbee and UPS.
 - **Account and add-ons** – linking to your account, plan and AI credits, remote access, two-factor
@@ -441,24 +458,37 @@ automatically. It signs in to the home system with its own local account “Par�
 
 ### What the buddy may do, and privacy
 
-- **What the buddy may do:** in **Passwords and privacy** you choose per area (device control, automations,
-  dashboards, devices, cameras, network, energy, system, Proxmox, House manager) **On its own** / **Only with my
+- **What the buddy may do:** in **Passwords and privacy** you choose per area (device control, locks/alarm/gates,
+  automations, dashboards, devices, cameras, camera recording, network, energy, system, Proxmox, House manager) **On its own** / **Only with my
   OK** / **Not allowed**. The add-on enforces it – the buddy can't get around it.
   - *On its own* = it makes the change without asking, even a risky one (such as unlocking or opening a garage
-    door) – always after a backup, recorded in Change history and revertible.
-  - By default network, system and Proxmox are *Only with my OK*, the rest *On its own*.
+    door), and records it in Change history.
+  - By default network, system, Proxmox, locks/alarm/gates and camera recording are *Only with my OK*, the rest
+    *On its own*.
   - Changing the internet connection, a Wi-Fi name or password, going back to an older backup, removing an
     integration and stopping or restarting a virtual machine **always** need your OK.
+  - Changes made with the standard tools can be **undone** in Change history, even offline. What cannot be undone
+    automatically: manual mode on another device's page, Proxmox console commands and things that already happened
+    (a sent message, an opened gate).
 - **Confirm in the chat:** whatever waits for your OK is confirmed with a button right under the reply (or in
   Change history under Waiting for you). A proposal is valid for 30 minutes.
 - **What goes to the cloud:** your message and what the buddy needs for the task (device names, states). Photos
   in the chat, photos of documents and the current camera picture you ask about are only read in the cloud for
-  that answer and are not kept in the conversation. The files of documents, contracts and the pantry are stored at home
+  that answer and are not kept in the conversation. The replies come from the Claude AI by Anthropic (USA) – it receives
+  whatever the buddy reads, does not train on it under its terms and deletes it within 30 days; suspected abuse may be
+  kept for up to 2 years. The files of documents, contracts and the pantry are stored at home
   only; when you ask the buddy about them it reads their data (title, shop, price, dates). It gets the home map (rooms
   and devices) with every message and, depending on the question, also reads history, the list of camera events (time,
   what was recognised), the location of people or devices on the network. Camera video recordings stay at home; the
   buddy does not see Vault passwords and we mask passwords in settings and logs. Without an account the home only
   announces itself to the cloud (identity, version, status).
+- **Remote access (PRO)** runs through Cloudflare. The connection is encrypted from your phone to Cloudflare and from
+  Cloudflare to your home, but Cloudflare technically decrypts it on the way – including camera images and sign-in. If
+  you don't want that, leave remote access off.
+- **People in your home:** depending on your question, the buddy can read the location of phones and people, camera
+  events and the names of recognised faces. Tell everyone who lives with you. A camera should only cover your own
+  property; turn on face recognition only for people who agree to it (for a child, the parent).
+- Details: [privacy policy](https://www.chytrejdum.cz/en/privacy/).
 
 ### Voice and another AI – where the data goes
 
