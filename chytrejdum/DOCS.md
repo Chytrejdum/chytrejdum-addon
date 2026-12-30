@@ -86,8 +86,10 @@ Kolik kreditů zbývá, vidíš pořád dole v menu.
 - **Virtuální stroje (Proxmox):** „restartuj Frigate“, „zazálohuj domácí systém“, „přidej mu paměť“.
 - **Denní hlášení a tipy:** každé ráno sám řekne, co dům potřebuje; o tip na vylepšení si řekneš v návrzích pod
   rozhovorem („Máš pro mě tip?“).
-- **Fotky a diktování:** tlačítkem **+** přiložíš až tři fotky (štítek, zapojení, chybová hláška, snímek
-  obrazovky). Tlačítkem **Mluvit** zprávu nadiktuješ – řeč na text převádí tvůj prohlížeč nebo telefon.
+- **Fotky a diktování:** tlačítkem **+** nebo přetažením do rozhovoru přiložíš až 50 fotek najednou – jednotlivě,
+  celou složku nebo ZIP (štítek, zapojení, chybová hláška, snímek obrazovky). Ostatní soubory ze složky nebo ZIPu se
+  uloží do sdílené složky pro parťáka. Fotky se před odesláním zmenší; každá stojí AI kredity, padesát fotek zhruba
+  10 až 25 kreditů podle náročnosti úkolu. Tlačítkem **Mluvit** zprávu nadiktuješ – řeč na text převádí tvůj prohlížeč nebo telefon.
   Tlačítkem s reproduktorem zapneš **čtení nahlas** – parťák říká, co právě dělá, a přečte odpověď. S balíčkem PRO přirozeným hlasem, jinak nejlepším českým hlasem, který tvůj telefon nebo dům má. Průběh i odpověď čte stejný hlas; z průběhu říká jen to poslední. Když začneš psát, mluvit nebo něco potvrdíš, zmlkne; pod čtenou odpovědí je tlačítko **Zastavit čtení**. V aplikaci domácího systému v telefonu (místní adresa) otevře tlačítko mikrofonu hlasové okno aplikace – mluvíš s hlasovou linkou domu.
   Před prvním zapnutím hlasu ti aplikace ukáže, kam data jdou (viz **Hlas a jiná AI – kam jdou data** níže).
   Mikrofon pustí prohlížeč jen na adrese s https; na místní adrese diktuj mikrofonem na klávesnici telefonu.
@@ -407,8 +409,10 @@ The credits you have left are always shown at the bottom of the menu.
 - **Virtual machines (Proxmox):** "restart Frigate", "back up the home system", "give it more memory".
 - **Daily report and tips:** every morning it tells you on its own what the home needs; once a day it suggests an
   improvement based on your devices (the **Do it** button).
-- **Photos and dictation:** the **+** button attaches up to three photos (a label, wiring, an error message,
-  a screenshot). The **Speak** button dictates a message – your browser or phone turns speech into text.
+- **Photos and dictation:** with the **+** button or by dragging into the chat you attach up to 50 photos at once –
+  one by one, a whole folder or a ZIP (a label, wiring, an error message, a screenshot). Other files from the folder or
+  ZIP go to the buddy's shared folder. Photos are shrunk before sending; each costs AI credits, fifty photos roughly
+  10 to 25 credits depending on the task. The **Speak** button dictates a message – your browser or phone turns speech into text.
   The speaker button turns on **reading aloud** – the buddy says what it is doing and reads the reply. With PRO in a natural voice, otherwise with the best voice your phone or home has. Progress and the reply use the same voice; of the progress it only says the latest line. It goes quiet when you start typing, speaking or confirm something; a **Stop reading** button sits under the reply being read. In the home system's phone app (local address) the microphone button opens the app's own voice window – you talk to the home's voice pipeline.
   Before you turn voice on for the first time the app shows where the data goes (see **Voice and another AI – where the data goes** below).
   The browser only allows the microphone on an https address; on a local address dictate with the microphone on
