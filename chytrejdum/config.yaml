@@ -2,7 +2,7 @@
 # Plná práva jako na krabičce (doplňky, zálohy, aktualizace, kamery, Zigbee); změny jen na pokyn uživatele,
 # rizikové s potvrzením – samo od sebe nastavení systému nemění (agent/chytrejdum_agent/addon.py).
 name: Chytrej dům
-version: "0.9.153"
+version: "0.9.154"
 slug: chytrejdum
 description: "Parťák, který se ti postará o dům: automatizace, kamery, zálohy, závady i termíny. Ty určuješ, co smí. · A buddy that looks after your home: automations, cameras, backups, faults and deadlines. You decide what it may do."
 url: https://www.chytrejdum.cz/doplnek/

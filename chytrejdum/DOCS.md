@@ -43,9 +43,23 @@ a vytvoř mu kód. Technik ho zadá ve svém účtu na moje.chytrejdum.cz v čá
   balíčkem.
 - Skončí to samo po zvolené době. Dřív to můžeš ukončit ty i technik, on i na dálku z webu.
 - Jméno parťáka a uživatele si pak nastavíš po svém. Rozhovory, které vedl technik, zůstanou u jeho účtu a jeho paměť se
-  v tvém domě nepoužije.
+  v tvém domě nepoužije. Zápisky o tom, co v domě řešil, zůstanou v domě a uvidíš je; on tvoje nevidí.
 
 Funguje to i u domu, který ještě k žádnému účtu nepatří.
+
+**Až technik skončí,** otevři **Účet a doplňky → Převzít dům po technikovi**. Zadáš heslo, které máš od něj, a zvolíš si vlastní. Všechna
+zařízení přihlášená pod starým se odhlásí. Pokud ještě dolaďuje, nech ho připojeného a na stejné stránce mu vytvoř vlastní přihlášení na
+1 den až měsíc: funguje jen u tebe doma a samo skončí.
+
+### Návštěva
+
+V **Uživatelé → Pozvat návštěvu** vybereš jméno, dobu a pár věcí, třeba světla v obýváku a topení v pokoji. Host naskenuje QR kód a uvidí jen
+tahle tlačítka. Nic neinstaluje a nepřihlašuje se.
+
+- Funguje to jen v domácí síti, nejdéle měsíc. Pozvánku zrušíš kdykoli.
+- Zámky, vrata a brány povolíš po jednom a jen v hodinách, které určíš. Při každém otevření ti přijde zpráva do telefonu.
+- Kamery a alarm povolit nejde. Co návštěva udělala, je v Historii změn.
+- Ze samostatné Wi-Fi pro hosty stránka funguje, jen když máš router MikroTik připojený v aplikaci a při vytváření pozvánky to povolíš.
 
 ## Co mu napsat
 
@@ -59,6 +73,7 @@ Funguje to i u domu, který ještě k žádnému účtu nepatří.
 | zkontrolovat, co je venku | „Kdo byl dnes u branky?“ · „Je otevřená brána?“ |
 | nezapomenout | „Připomeň mi za rok revizi kotle.“ · „Přidej na nákup mléko.“ |
 | poradit s nákupem | „Chci hlídat vodu v kotelně, co koupit?“ |
+| něco hlídat delší dobu | „Sleduj 14 dní spotřebu a dej vědět, když začne růst.“ · „Hlídej, jestli se koupelna stihne vyvětrat.“ |
 | nápad | „Máš pro mě tip?“ |
 
 Můžeš mu poslat i **fotky** (tlačítkem **+** nebo přetažením, až 50 najednou, i celou složku nebo ZIP): štítek zařízení,
@@ -66,7 +81,14 @@ zapojení, chybovou hlášku. A **soubory** jako návod, ceník nebo PDF do 25 M
 a parťák si je přečte, když o nich napíšeš. Word a Excel ulož předtím jako PDF nebo CSV.
 
 U delší práce vidíš, co zrovna dělá. Zastavíš ho tlačítkem **Stop** a co už je hotové, zůstane. Další zprávu můžeš napsat hned,
-počká ve frontě.
+počká ve frontě. Nemusíš u toho sedět: když odpověď nikdo nevidí, přijde jako oznámení na telefon toho, kdo se ptal, a klepnutím se
+vrátíš do domu. Vypnout to jde v **Upozornění → Zprávy od parťáka**.
+
+Navrženou odpověď vložíš do pole kliknutím, na počítači i šipkou doprava, a před odesláním k ní můžeš něco dopsat.
+
+**Dlouhodobé sledování.** Parťák navrhne, co, jak často a do kdy bude hlídat, a na kartě uvidíš odhad kreditů. Začne až po potvrzení. Čísla
+počítá dům sám, jedna kontrola stojí obvykle asi desetinu kreditu. Ozve se, když má co říct, a na konci to shrne. Bez kreditů kontrola
+neproběhne a přijde jen krátké upozornění. Úkoly upravíš, pozastavíš a smažeš na stránce **Sledování**.
 
 ## S čím ti pomůže
 
@@ -110,7 +132,7 @@ parťák obejít nemůže.
 |---|---|---|
 | Ovládání zařízení | světla, topení, žaluzie, zamykání, scény, hudba | Smí sám |
 | Zámky, alarm, vrata a brány | odemknutí, vypnutí alarmu, otevření vrat, i přes automatizaci | **Jen s potvrzením** |
-| Automatizace a scény | vytváření, úpravy, vypínání, mazání | Smí sám |
+| Automatizace a scény | vytváření, úpravy, vypínání, mazání; nové dlouhodobé sledování vždy potvrzuješ | Smí sám |
 | Ovládací panely | panely a centrální tablet | Smí sám |
 | Zařízení, místnosti a integrace | přidávání, názvy, místnosti, Zigbee, ESP | Smí sám |
 | Kamery | hledání, přidání, obraz, hesla, zóny, obličeje | Smí sám |
@@ -137,9 +159,12 @@ hlasem**. Hlasové zařízení nepozná, kdo mluví, tak si to rozmysli. Zamknou
 povolení zase zrušíš, se hlasu schová úplně). Alarm hlasem vypnout nejde.
 
 **Paměť.** V jednom rozhovoru navazuje na to, co jste si napsali. Nový začneš tlačítkem **Nový rozhovor**; sám začne po 6 hodinách
-ticha. Trvalá přání („v ložnici 19 °C“) si s placenou AI zapíše sám, nejvýš 40, nebo mu řekni „zapamatuj si…“. Po rozhovoru si
-poznamená i to, co jste řešili, aby mohl příště navázat. Paměť je v našem cloudu, dokud ji nesmažeš větou „zapomeň…“ nebo na portálu
-v **Nastavení → Paměť parťáka**.
+ticha. S placenou AI si ke každé věci, kterou řešíte, píše zápisek: kde jste skončili, co zbývá, u poruchy příčinu a opravu. Druhý den
+stačí napsat „pojďme pokračovat v měření“. Zápisky drží měsíc a jsou uložené u tebe doma, zašifrované; do cloudu odejdou jen s tvojí
+zprávou. Uvidíš a smažeš je v rozhovoru pod **+ → Co si parťák pamatuje**, kde jde paměť i vypnout.
+
+Trvalá přání („v ložnici 19 °C“) si zapíše sám, nejvýš 40, nebo mu řekni „zapamatuj si…“. Ta jsou u tvého účtu v cloudu, dokud je
+nesmažeš větou „zapomeň…“ nebo na portálu v **Nastavení → Paměť parťáka**.
 
 ## Kde co je
 
@@ -149,6 +174,7 @@ v **Nastavení → Paměť parťáka**.
 | **Zařízení a místnosti** | místnosti, přidání zařízení, hlídač baterií a odpojených zařízení, úklid |
 | **Kamery** | obraz, hesla, záznam, zóny a masky, obličeje |
 | **Automatizace** | seznam s vysvětlením, co která dělá, průvodce |
+| **Sledování** | co parťák dlouhodobě hlídá, výsledky, úprava, pozastavení, smazání |
 | **Ovládací panely** | nové panely, kdo má který výchozí, tablet na zdi (Fully Kiosk) |
 | **Správce domu** | doklady, smlouvy a revize, nákup a zásoby, svoz odpadu, termíny |
 | **Uživatelé** | lidé v domácnosti, jejich telefony a panely, účty pro tablet nebo auto |
@@ -203,6 +229,8 @@ Bez účtu se dům našemu cloudu jen ohlásí: identita, verze, stav připojen�
 | Co | Kam to jde |
 |---|---|
 | **Zpráva parťákovi** | Do našeho cloudu a k umělé inteligenci Claude od společnosti Anthropic (USA). S ní mapa domu (místnosti a zařízení) a to, co si k odpovědi přečte: stavy, historie, podle dotazu události z kamer, údaje z dokladů, kdo je doma (bez souřadnic), zařízení v síti, protokoly systému nebo soubor ze sdílené složky. Anthropic na tom podle svých podmínek netrénuje a maže to do 30 dnů, při podezření na zneužití nejpozději do 2 let. |
+| **Kontrola sledování** | Zadání, poznámky z minula, názvy sledovaných zařízení a souhrn jejich hodnot. V cloudu se obsah neukládá, úkoly a výsledky jsou doma, zašifrované. |
+| **Oznámení do telefonu** | Posílá je domácí systém přes službu své aplikace a servery Applu nebo Googlu. U zprávy od parťáka je v nich i začátek odpovědi, jde to vypnout. |
 | **Fotky, doklady, snímek kamery** | Přečtou se jen pro tu odpověď a do rozhovoru se neukládají. |
 | **Mluvení do mikrofonu** | Řeč převádí tvůj prohlížeč; Chrome a většina telefonů k tomu posílá zvuk svému výrobci (Google, Apple). K nám zvuk nejde. |
 | **Čtení přirozeným hlasem** | Větu posílá dům přímo službě Google Cloud Text-to-Speech v EU. Google vidí i internetovou adresu (IP) domácnosti, jméno ani účet ne, a podle své dokumentace nic neukládá. My se dozvíme jen počet znaků. |
@@ -306,7 +334,8 @@ Aby se mohl postarat o celý dům, potřebuje široká oprávnění. Co z nich s
   jen to, které zařízení se kdy přihlásilo, co smí aplikace v telefonu a kdo má dvoufázové ověření; přihlašovací klíče nepoužívá ani
   nikam neposílá,
 - používat USB a sériová zařízení (Zigbee a Thread adaptéry),
-- hledat kamery a zařízení v domácí síti; kamery přidá do doplňku Frigate a napojí ho na MQTT (čidla „osoba“).
+- hledat kamery a zařízení v domácí síti; kamery přidá do doplňku Frigate a napojí ho na MQTT (čidla „osoba“),
+- otevřít v domácí síti stránku pro návštěvu (port 8797). Běží, jen dokud je někdo pozvaný, a z internetu na ni nejde.
 
 Nastavení systému mění jen na tvůj pokyn, nebo na pokyn parťáka v mezích, které mu nastavíš. Sám udělá jen dvě drobnosti: při startu uloží
 do složky `custom_components` soubory své hlasové linky (zapneš si ji až ty) a integraci, která přestane fungovat, zkusí znovu načíst.
@@ -379,9 +408,23 @@ up to a week) and create a code for them. They enter it in their account at moje
   access follows your plan.
 - It ends by itself when the time is up. You or the technician can end it earlier; they can do so remotely from the web.
 - You then set the buddy's name and the users your own way. The technician's conversations stay with their account, and
-  their memory isn't used in your home.
+  their memory isn't used in your home. Notes on what they worked on stay in your home and you can see them; they can't see yours.
 
 This also works for a home that doesn't belong to any account yet.
+
+**When the technician is done,** open **Account and add-ons → Take over the home from the technician**. Enter the password you got from them and
+choose your own. Every device signed in with the old one is signed out. If they're still fine-tuning, leave them connected and create their own
+sign-in on the same page for 1 day up to a month: it works only at your home and ends by itself.
+
+### Visitors
+
+Under **Users → Invite a visitor** choose a name, a time and a few things, such as the living room lights and the heating in one room. Your guest
+scans a QR code and sees only those buttons. There's nothing to install and no sign-in.
+
+- It works only on your home network, for a month at most. You can cancel an invitation at any time.
+- You allow locks, gates and garage doors one by one and only in the hours you set. You get a message on your phone each time one is opened.
+- Cameras and the alarm can't be allowed. What a visitor did is in Change history.
+- From a separate guest Wi-Fi the page works only if your MikroTik router is connected in the app and you allow it when creating the invitation.
 
 ### What to say
 
@@ -395,6 +438,7 @@ This also works for a home that doesn't belong to any account yet.
 | check what's outside | “Who was at the gate today?” · “Is the gate open?” |
 | not forget | “Remind me about the boiler inspection in a year.” · “Add milk to the shopping list.” |
 | get buying advice | “I want to watch for leaks in the boiler room, what should I buy?” |
+| watch something over time | “Watch my electricity use for 14 days and tell me if it grows.” · “Does the bathroom air out in time?” |
 | get an idea | “Got a tip for me?” |
 
 You can also send **photos** (with the **+** button or by dragging them in, up to 50 at once, even a whole folder or a ZIP): a
@@ -402,7 +446,15 @@ device label, wiring, an error message. And **files** such as a manual, price li
 the `share/chytrejdum` folder and the buddy reads them when you mention them. Save Word and Excel files as PDF or CSV first.
 
 With longer jobs you see what it's working on. Stop it with **Stop**; whatever is already done stays. You can write the next message
-right away, it waits in the queue.
+right away, it waits in the queue. You don't have to sit there: when nobody sees the reply, it arrives as a notification on the phone of
+whoever asked, and a tap takes you back. Turn it off under **Alerts → Messages from the buddy**.
+
+Click a suggested reply to put it into the text field (on a computer the right arrow works too) and add to it before you send it.
+
+**Long-term watching.** The buddy suggests what to watch, how often and until when, and the card shows the estimated credits. It starts only
+after you confirm. Your home does the maths itself; one check usually costs about a tenth of a credit. It gets back to you when there's
+something to say and sums it up at the end. Without credits the check doesn't run and you only get a short notice. Edit, pause and delete
+tasks on the **Watching** page.
 
 ### How it helps
 
@@ -452,7 +504,7 @@ add-on enforces it, so the buddy can't get around it.
 |---|---|---|
 | Device control | lights, heating, blinds, locking, scenes, music | On its own |
 | Locks, alarm, garage doors and gates | unlocking, disarming, opening gates, even through an automation | **Only with my OK** |
-| Automations and scenes | creating, editing, turning off, deleting | On its own |
+| Automations and scenes | creating, editing, turning off, deleting; you always confirm a new long-term watch | On its own |
 | Dashboards | dashboards and the central tablet | On its own |
 | Devices, rooms and integrations | adding, names, rooms, Zigbee, ESP | On its own |
 | Cameras | finding, adding, picture, passwords, zones, faces | On its own |
@@ -480,9 +532,13 @@ voice device can't tell who's speaking, so think it over. Locking and closing by
 take back is hidden from voice completely). The alarm can't be disarmed by voice.
 
 **Memory.** Within one conversation it follows what you've written to each other. Start a new one with **New conversation**; one also starts after
-6 hours of silence. With paid AI it notes lasting wishes (“19 °C in the bedroom”) by itself, up to 40, or tell it “remember…”. After a
-conversation it also notes what you worked on, so it can pick up next time. The memory stays in our cloud until you say “forget…” or
-delete it in the portal under **Nastavení → Paměť parťáka** (Settings → Buddy memory).
+6 hours of silence. With paid AI it keeps a note on each thing you work on: where you left off, what remains and, for a fault, its cause
+and fix. The next day just write “let's continue with the measuring”. The notes are kept for a month and stored in your home, encrypted;
+they go to the cloud only with your message. See and delete them in the chat under **+ → What the buddy remembers**, where you can also
+turn the memory off.
+
+It notes lasting wishes (“19 °C in the bedroom”) by itself, up to 40, or tell it “remember…”. Those stay with your account in the cloud
+until you say “forget…” or delete them in the portal under **Nastavení → Paměť parťáka** (Settings → Buddy memory).
 
 ### Where to find things
 
@@ -492,6 +548,7 @@ delete it in the portal under **Nastavení → Paměť parťáka** (Settings →
 | **Devices and rooms** | rooms, adding devices, battery and disconnection watch, clean-up |
 | **Cameras** | picture, passwords, recording, zones and masks, faces |
 | **Automations** | a list that explains what each one does, a guide |
+| **Watching** | what the buddy watches over time, results, editing, pausing, deleting |
 | **Dashboards** | new dashboards, who has which one by default, the wall tablet (Fully Kiosk) |
 | **House manager** | documents, contracts and inspections, shopping and pantry, bin days, deadlines |
 | **Users** | people in the household, their phones and dashboards, accounts for a tablet or car |
@@ -548,6 +605,8 @@ problems by type. No device names and nothing from inside your home. Otherwise:
 | What | Where it goes |
 |---|---|
 | **A message to the buddy** | To our cloud and to Claude, an AI by Anthropic (USA). Along with it goes a map of your home (rooms and devices) and what the buddy reads to answer: states, history and, depending on your question, camera events, details from documents, who is at home (without coordinates), devices on your network, system logs or a file from the shared folder. Under its terms Anthropic doesn't train on this and deletes it within 30 days, or within 2 years at the latest if misuse is suspected. |
+| **A watching check** | The task, notes from last time, the names of the watched devices and a summary of their values. The content isn't stored in the cloud; tasks and results stay at home, encrypted. |
+| **Phone notifications** | Sent by the home system through its app's service and Apple's or Google's servers. A message from the buddy includes the start of the reply; you can turn that off. |
 | **Photos, documents, a camera still** | Read only for that one answer and not saved in the conversation. |
 | **Speaking into the microphone** | Your browser turns speech into text; Chrome and most phones send the audio to their maker (Google, Apple) for that. No audio reaches us. |
 | **Reading in a natural voice** | Your home sends the sentence directly to Google Cloud Text-to-Speech in the EU. Google also sees your home's internet (IP) address, but not your name or account, and according to its documentation stores nothing. We only learn the number of characters. |
@@ -649,7 +708,8 @@ To look after the whole home it needs broad permissions. What the buddy may use 
 - read and change files of the home system and other add-ons (configuration, shared files, media, backups); from the account files it reads only
   which device signed in and when, what the phone app may do and who has two-factor authentication; it never uses or sends sign-in keys,
 - use USB and serial devices (Zigbee and Thread adapters),
-- look for cameras and devices on your home network; it adds cameras to the Frigate add-on and connects it to MQTT (“person” sensors).
+- look for cameras and devices on your home network; it adds cameras to the Frigate add-on and connects it to MQTT (“person” sensors),
+- open a visitor page on your home network (port 8797). It runs only while someone is invited and can't be reached from the internet.
 
 It changes your system's settings only when you ask, or when the buddy does within the limits you set. By itself it only does two small things: at start
 it stores the files for its voice line in the `custom_components` folder (you turn the voice line on yourself), and it tries to reload an integration

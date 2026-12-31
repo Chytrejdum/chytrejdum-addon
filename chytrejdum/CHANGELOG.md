@@ -1,5 +1,63 @@
 # Co je nového · What's new
 
+## 0.9.154
+
+**Česky**
+
+- **Dlouhodobé sledování:** „Sleduj 14 dní spotřebu a dej vědět, když začne růst.“ Parťák navrhne, jak často a do kdy, ukáže odhad kreditů
+  a začne, až to potvrdíš. Ozve se na telefon a do rozhovoru. Úkoly upravíš, pozastavíš a smažeš na nové stránce **Sledování**.
+- **Odpověď na telefon:** zamkneš telefon nebo přepneš jinam a odpověď přijde jako oznámení. Klepnutím se vrátíš. Nastavíš to v **Upozornění**.
+- **Navržené odpovědi** se kliknutím nebo šipkou doprava vloží do pole a můžeš k nim něco dopsat. Samy se už neodešlou.
+- **Míň kreditů:** hledání na webu stojí zhruba desetinu a práce v prohlížeči už nezdražuje další zprávy.
+- **Oprava:** klepnutí na upozornění z doplňku nikam nevedlo, teď otevře Chytrej dům.
+- **Paměť parťáka:** ke každé věci, kterou spolu řešíte, si píše zápisek a drží ho měsíc. Druhý den stačí napsat „pojďme pokračovat
+  v měření“ a ví, kde jste skončili. Když se stejná porucha vrátí, pozná to. Zápisky jsou uložené u tebe doma, zašifrované: v rozhovoru
+  **+ → Co si parťák pamatuje** je uvidíš, smažeš, nebo paměť vypneš.
+- **Kratší odpovědi:** parťák píše stručněji a delší odpověď rozdělí do víc zpráv.
+- **Prevence:** po opravě navrhne, jak to příště nenechat spadnout. Umí zapnout **hlídače**, který spadlý doplněk nebo domácí systém sám
+  znovu spustí, a na spadlý doplněk tě dům upozorní.
+- **Síť (MikroTik):** parťák ví, kolik které zařízení právě stahuje a odesílá, a umí zařízení na Wi-Fi znovu připojit, aby si vzalo novou
+  adresu. Oprava: blokované zařízení se změnou adresy už neodblokuje.
+- **Návštěva:** v Uživatelích vytvoříš QR kód, za kterým host uvidí jen tlačítka, která mu vybereš. Jen u tebe doma a na dobu, kterou zvolíš.
+- **Převzít dům po technikovi:** zvolíš si vlastní heslo a zařízení technika se odhlásí. Když ještě dolaďuje, může zůstat připojený a dostat
+  vlastní přihlášení na pár dní.
+- **Energie v pondělním souhrnu:** kdo má nastavený panel Energie, uvidí ve zprávě „Tvůj dům tento týden“ i odběr ze sítě za 7 dní a srovnání
+  s týdnem předtím, výrobu fotovoltaiky a dodávku do sítě. Počítá se v domě, bez kreditů.
+- **Dovolená:** v Automatizacích jsou dva nové nápady pro prázdný dům. Večer se rozsvítí světlo, aby dům nevypadal opuštěně, a topení se stáhne
+  na úspornou teplotu a po návratu vrátí. Nic se nepřepíná ručně: dům pozná sám, že nikdo není doma déle než den. Každá osoba musí mít
+  v domácím systému telefon, jinak se nic nestane.
+- **Oprava změny hesla:** v doplňku nešlo změnit heslo majitele ani člena domácnosti, domácí systém to dovolí jen majiteli. Aplikace si teď
+  řekne o jeho heslo a změnu udělá pod ním. Stejně je opravené zapnutí ověření kódem u ostatních lidí.
+
+**English**
+
+- **Long-term watching:** “Watch my electricity use for 14 days and tell me if it grows.” The buddy suggests how often and until when, shows
+  the estimated credits and starts once you confirm. It gets back to you on your phone and in the chat. Edit, pause and delete tasks on the
+  new **Watching** page.
+- **Replies on your phone:** lock your phone or switch away and the reply arrives as a notification. Tap it to return. Set it up under **Alerts**.
+- **Suggested replies** go into the text field with a click or the right arrow, so you can add to them. They're no longer sent by themselves.
+- **Fewer credits:** a web search costs roughly a tenth, and work in the browser no longer makes the following messages more expensive.
+- **Fix:** tapping an alert from the add-on led nowhere, now it opens Chytrej dům.
+- **Buddy memory:** it keeps a note on each thing you work on together, for a month. The next day just write “let's continue with the
+  measuring” and it knows where you left off. When the same fault comes back, it recognises it. The notes are stored in your home, encrypted:
+  see them, delete them or turn the memory off in the chat under **+ → What the buddy remembers**.
+- **Shorter replies:** the buddy writes more briefly and splits a longer answer into several messages.
+- **Prevention:** after a fix it suggests how to keep it from happening again. It can turn on the **watchdog** that restarts a crashed add-on
+  or the home system by itself, and your home alerts you to a crashed add-on.
+- **Network (MikroTik):** the buddy knows how much each device is downloading and uploading right now, and can make a Wi-Fi device reconnect
+  so it takes its new address. Fix: changing the address of a blocked device no longer unblocks it.
+- **Visitors:** under Users you create a QR code that shows your guest only the buttons you choose. Only at your home and for the time you choose.
+- **Take over the home from a technician:** choose your own password and the technician's devices are signed out. If they're still fine-tuning,
+  they can stay connected and get their own sign-in for a few days.
+- **Energy in the Monday summary:** if the Energy dashboard is set up, the “Your home this week” message also shows grid consumption over 7 days
+  compared with the week before, solar production and energy returned to the grid. Calculated at home, no credits.
+- **Holiday:** Automations has two new ideas for an empty house. A light comes on in the evening so the house looks lived in, and the heating
+  drops to a saving temperature and returns when you come back. No switch to flip: the house notices by itself that nobody has been home for more
+  than a day. Every person needs a phone in the home system, otherwise nothing happens.
+- **Password change fixed:** in the add-on you couldn't change the owner's or a household member's password, because the home system allows it
+  only to the owner. The app now asks for the owner's password and makes the change under it. Turning on code verification for other people is
+  fixed the same way.
+
 ## 0.9.153
 
 **Česky**
