@@ -2,7 +2,7 @@
 
 **Česky** · [English below](#english)
 
-**Parťák, který se ti postará o dům. A ty určuješ, co smí.**
+**AI osobní parťák do Home Assistantu.** Jednoduchá správa a ovládání chytré domácnosti s důrazem na soukromí dat a vlastní kontrolu. Přehledné a užitečné funkce pro celou domácnost na jednom místě.
 
 Napíšeš mu obyčejnou češtinou, co chceš, třeba „rozsviť v noci tlumeně chodbu, když se otevřou dveře“, a on to
 v domácím systému nastaví. Pohlídá zálohy, baterie a aktualizace, najde, proč něco nejde, a pomůže ti s čímkoli kolem
@@ -51,12 +51,16 @@ Funguje to i u domu, který ještě k žádnému účtu nepatří.
 zařízení přihlášená pod starým se odhlásí. Pokud ještě dolaďuje, nech ho připojeného a na stejné stránce mu vytvoř vlastní přihlášení na
 1 den až měsíc: funguje jen u tebe doma a samo skončí.
 
-### Návštěva
+### Návštěva a hosté v apartmánu
 
 V **Uživatelé → Pozvat návštěvu** vybereš jméno, dobu a pár věcí, třeba světla v obýváku a topení v pokoji. Host naskenuje QR kód a uvidí jen
 tahle tlačítka. Nic neinstaluje a nepřihlašuje se.
 
-- Funguje to jen v domácí síti, nejdéle měsíc. Pozvánku zrušíš kdykoli.
+- Funguje to jen na místní síti, nejdéle měsíc. Pozvánku zrušíš kdykoli.
+- **Pobyt od příjezdu do odjezdu:** zvol **od příjezdu do odjezdu** a zadej datum a čas. Kód můžeš poslat nebo vytisknout i půl roku dopředu,
+  začne fungovat až s příjezdem. Dej domu v routeru pevnou adresu, jinak kód po její změně přestane platit.
+- **Vybrat totéž co minule** předvyplní stejná tlačítka i hodiny pro dalšího hosta.
+- Stránka je česky nebo anglicky podle telefonu hosta.
 - Zámky, vrata a brány povolíš po jednom a jen v hodinách, které určíš. Při každém otevření ti přijde zpráva do telefonu.
 - Kamery a alarm povolit nejde. Co návštěva udělala, je v Historii změn.
 - Ze samostatné Wi-Fi pro hosty stránka funguje, jen když máš router MikroTik připojený v aplikaci a při vytváření pozvánky to povolíš.
@@ -364,7 +368,7 @@ Chytrej dům je nezávislý projekt, není spojen s projektem Home Assistant ani
 
 ## English
 
-**A buddy that looks after your home. And you decide what it may do.**
+**A personal AI buddy for Home Assistant.** Simple management and control of your smart home, with an emphasis on data privacy and staying in control. Clear, useful features for the whole household in one place.
 
 Tell it in plain words what you want, such as “dim the hallway light at night when the door opens”, and it sets it up in
 your home system. It watches over backups, batteries and updates, finds out why something isn't working and helps with
@@ -416,12 +420,16 @@ This also works for a home that doesn't belong to any account yet.
 choose your own. Every device signed in with the old one is signed out. If they're still fine-tuning, leave them connected and create their own
 sign-in on the same page for 1 day up to a month: it works only at your home and ends by itself.
 
-### Visitors
+### Visitors and apartment guests
 
 Under **Users → Invite a visitor** choose a name, a time and a few things, such as the living room lights and the heating in one room. Your guest
 scans a QR code and sees only those buttons. There's nothing to install and no sign-in.
 
-- It works only on your home network, for a month at most. You can cancel an invitation at any time.
+- It works only on the local network, for a month at most. You can cancel an invitation at any time.
+- **A stay from arrival to departure:** choose **from arrival to departure** and enter the dates and times. You can send or print the code up to
+  half a year ahead; it starts working on arrival. Give your home a fixed address in the router, otherwise the code stops working when it changes.
+- **Choose the same as last time** fills in the same buttons and hours for the next guest.
+- The page is in Czech or English depending on the guest's phone.
 - You allow locks, gates and garage doors one by one and only in the hours you set. You get a message on your phone each time one is opened.
 - Cameras and the alarm can't be allowed. What a visitor did is in Change history.
 - From a separate guest Wi-Fi the page works only if your MikroTik router is connected in the app and you allow it when creating the invitation.

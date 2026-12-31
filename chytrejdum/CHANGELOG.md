@@ -1,5 +1,23 @@
 # Co je nového · What's new
 
+## 0.9.156
+
+**Česky**
+
+- **Hosté v apartmánu:** pozvánka s QR kódem může platit od příjezdu do odjezdu. Připravíš ji až půl roku dopředu a pro dalšího hosta vybereš
+  totéž co minule.
+- **Čtení nahlas:** úvodní věty k dalšímu kroku se už nečtou dvakrát a netváří se předčasně jako odpověď. Po kliknutí na Potvrdit nebo
+  Zamítnout parťák hned zmlkne.
+- **Nový popis doplňku** s obrázky a přehledem všeho, co umí.
+
+**English**
+
+- **Apartment guests:** an invitation with a QR code can be valid from arrival to departure. Prepare it up to half a year ahead and choose the
+  same as last time for the next guest.
+- **Reading aloud:** introductory sentences for the next step are no longer read twice and don't pose as the reply too early. The buddy goes
+  quiet as soon as you tap Confirm or Reject.
+- **A new add-on description** with pictures and an overview of everything it can do.
+
 ## 0.9.155
 
 **Česky**

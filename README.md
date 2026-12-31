@@ -2,9 +2,10 @@
 
 **Česky** · [English](#english)
 
-**Parťák, který se ti postará o dům. A ty určuješ, co smí.**
+**AI osobní parťák do Home Assistantu.** Jednoduchá správa a ovládání chytré domácnosti s důrazem na soukromí dat a vlastní kontrolu. Přehledné a užitečné funkce pro celou domácnost na jednom místě.
 
-Napíšeš mu obyčejnou větu a on to v Home Assistantu nastaví. Bez YAML a hledání entit:
+V postranním panelu ti přibude aplikace s chatem. Napíšeš, co chceš nebo co nefunguje, a parťák to nastaví, nebo najde příčinu. Bez YAML
+a hledání entit:
 
 > „Rozsviť v noci tlumeně chodbu, když se otevřou dveře.“
 >
@@ -12,8 +13,7 @@ Napíšeš mu obyčejnou větu a on to v Home Assistantu nastaví. Bez YAML a hl
 >
 > „Připomeň mi za rok revizi kotle.“
 
-K tomu dostaneš aplikaci v postranním panelu, kde máš celý dům na pár přehledných stránkách: zařízení, kamery, zálohy, hesla
-i termíny.
+![Rozhovor s parťákem](images/chat-cs.png)
 
 [![Přidat repozitář do Home Assistantu](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fchytrejdum%2Fchytrejdum-addon)
 
@@ -25,13 +25,17 @@ Víc obrázků a cen je na [chytrejdum.cz/doplnek](https://www.chytrejdum.cz/dop
 |---|---|
 | **Automatizace a scény** | Vytvoří je z tvé věty, upraví a vysvětlí i ty staré, ve kterých už se nevyznáš. |
 | **Ovládací panely** | Panel na telefon, tablet nebo na zeď. Upraví i karty, které máš hotové. |
+| **Hosté a apartmány** | Host naskenuje QR kód a v telefonu má jen tlačítka, která mu vybereš. Bez aplikace a účtu, na místní Wi-Fi, od příjezdu do odjezdu. |
 | **Zařízení** | Provede tě přidáním (Zigbee, Wi-Fi, Matter, ESP), pohlídá baterie a najde, co už v domě nežije. |
 | **Když něco nejde** | Projde zařízení, integrace i protokoly, řekne ti, kde je chyba, a nabídne opravu. |
 | **Kamery** | Najde je, dá jim silné heslo a nastaví záznam s rozpoznáváním osob, aut a zvířat (Frigate). |
 | **Zálohy a aktualizace** | Noční zálohy, šifrování i kopii mimo počítač zapneš pár kliknutími. Aktualizuje až po záloze. |
 | **Starosti kolem domu** | Vyfotíš účtenku, smlouvu nebo revizi a termín ti připomene. Pohlídá nákup, zásoby i svoz odpadu. |
 | **Energie** | Přehled spotřeby, spotřebiče na přebytky ze solárů nebo v levných hodinách. |
-| **Síť** | Správa routeru MikroTik. U jiných značek ti poradí, co kde nastavit. |
+| **Dlouhodobé sledování** | „Hlídej 14 dní spotřebu a ozvi se, když začne růst.“ Výsledek přijde na telefon. |
+| **Hesla** | Trezor hesel k zařízením, zašifrovaný u tebe doma. |
+| **Technik** | Dočasný kód na 2 hodiny až týden. Dům zůstává tvůj. |
+| **Síť** | Správa podporovaného routeru (MikroTik): Wi-Fi i síť pro hosty, zařízení, blokování, firewall. U jiných značek ti poradí, co kde nastavit. |
 | **Proxmox** | Virtuální stroje, jejich zálohy, aktualizace a místo na disku. |
 
 Co nejde zařídit na dálku, s tím tě provede krok za krokem. A když něco neumí, řekne to.
@@ -96,9 +100,10 @@ Chytrej dům je nezávislý projekt. Není spojen s projektem Home Assistant ani
 
 ## English
 
-**A buddy that looks after your home. And you decide what it may do.**
+**A personal AI buddy for Home Assistant.** Simple management and control of your smart home, with an emphasis on data privacy and staying in control. Clear, useful features for the whole household in one place.
 
-Write a plain sentence and it sets things up in Home Assistant. No YAML, no hunting for entities:
+You get an app with a chat in the sidebar. Write what you want or what isn't working, and the buddy sets it up or finds the cause. No YAML,
+no hunting for entities:
 
 > “Dim the hallway light at night when the door opens.”
 >
@@ -106,7 +111,7 @@ Write a plain sentence and it sets things up in Home Assistant. No YAML, no hunt
 >
 > “Remind me about the boiler inspection in a year.”
 
-You also get an app in the sidebar with your whole home on a few clear pages: devices, cameras, backups, passwords and deadlines.
+![A conversation with the buddy](images/chat-en.png)
 
 [![Add the repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fchytrejdum%2Fchytrejdum-addon)
 
@@ -118,13 +123,17 @@ There's more at [chytrejdum.cz/en/add-on](https://www.chytrejdum.cz/en/add-on/).
 |---|---|
 | **Automations and scenes** | Builds them from your sentence, edits them and explains the old ones you've lost track of. |
 | **Dashboards** | A panel for your phone, tablet or wall. It can edit the cards you already have, too. |
+| **Guests and apartments** | A guest scans a QR code and gets only the buttons you choose. No app or account, on the local Wi-Fi, from arrival to departure. |
 | **Devices** | Walks you through adding them (Zigbee, Wi-Fi, Matter, ESP), watches batteries and finds the ones that are long gone. |
 | **When something isn't working** | Goes through devices, integrations and logs, tells you what's wrong and offers a fix. |
 | **Cameras** | Finds them, gives them strong passwords and sets up recording with person, car and animal detection (Frigate). |
 | **Backups and updates** | Nightly backups, encryption and a copy off the machine take a few clicks. Updates only after a backup. |
 | **Household chores** | Take a photo of a receipt, contract or inspection report and it reminds you in time. Tracks shopping, pantry and bin days. |
 | **Energy** | A consumption overview, appliances running on solar surplus or in cheap hours. |
-| **Network** | Manages a MikroTik router. For other brands it tells you what to set and where. |
+| **Long-term watching** | “Watch my electricity use for 14 days and tell me if it grows.” The result comes to your phone. |
+| **Passwords** | A vault for device passwords, encrypted in your home. |
+| **Technician** | A temporary code for 2 hours to a week. The home stays yours. |
+| **Network** | Manages a supported router (MikroTik): Wi-Fi and a guest network, devices, blocking, firewall. For other brands it tells you what to set and where. |
 | **Proxmox** | Virtual machines, their backups, updates and disk space. |
 
 If something has to be done by hand, it walks you through it. And if it can't do something, it says so.
