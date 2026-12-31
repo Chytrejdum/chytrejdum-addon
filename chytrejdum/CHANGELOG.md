@@ -1,5 +1,23 @@
 # Co je nového · What's new
 
+## 0.9.155
+
+**Česky**
+
+- **Tlačítko Home Assistant** nahoře v rozhovoru a v menu. Přepne hned, vrátí tě na stránku, ze které jsi přišel, a tlačítkem Zpět jsi
+  zase tady.
+- **Čtení nahlas** začne rovnou odpovědí, jak ji parťák píše, a zbylé kroky přeskočí. Znění karty k potvrzení už nečte, jen řekne, že na ni
+  máš kliknout.
+- **Po aktualizaci se otevřená stránka sama obnoví.** Dřív v ní zůstávalo staré číslo verze i staré chování, dokud jsi ji nezavřel.
+
+**English**
+
+- **Home Assistant button** at the top of the chat and in the menu. It switches instantly, takes you to the page you came from, and Back brings
+  you here again.
+- **Reading aloud** starts with the reply as the buddy writes it and skips the remaining steps. It no longer reads out the text of a
+  confirmation card, it only tells you to tap it.
+- **An open page refreshes itself after an update.** It used to keep the old version number and the old behaviour until you closed it.
+
 ## 0.9.154
 
 **Česky**

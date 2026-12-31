@@ -186,7 +186,7 @@ nesmažeš větou „zapomeň…“ nebo na portálu v **Nastavení → Paměť 
 | **Účet a doplňky** | účet, kredity, vlastní AI, přístup na dálku, vzhled a jazyk |
 
 Aplikaci otevře jen **správce** domácího systému, doplněk si to ověřuje sám. Ostatní ovládají dům ze svých panelů. V panelu
-domácího systému běží přes celé okno, zpátky tě vrátí položka **Domácí systém** v menu. Mluví česky nebo anglicky podle prohlížeče.
+domácího systému běží přes celé okno, do něj tě přepne tlačítko **Home Assistant** nahoře v rozhovoru nebo v menu, zpátky se dostaneš tlačítkem Zpět. Mluví česky nebo anglicky podle prohlížeče.
 
 ## Zdarma, kredity a PRO
 
@@ -560,7 +560,7 @@ until you say “forget…” or delete them in the portal under **Nastavení �
 | **Account and add-ons** | account, credits, your own AI, remote access, appearance and language |
 
 Only an **administrator** of the home system can open the app; the add-on checks this itself. Everyone else controls the home from
-their dashboards. Inside the home system the app runs full screen; **Home system** in the menu takes you back. It speaks Czech or English,
+their dashboards. Inside the home system the app runs full screen; the **Home Assistant** button at the top of the chat or in the menu takes you there, and Back brings you here again. It speaks Czech or English,
 depending on your browser.
 
 ### Free, credits and PRO
