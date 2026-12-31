@@ -221,6 +221,9 @@ povolené otevírat hlasem. Aplikace ti je nabídne skrýt. Malé modely mluví 
 
 - **Psaní hlasem:** tlačítkem **Mluvit** zprávu nadiktuješ (s PRO nebo s kredity). Prohlížeč pustí mikrofon jen na adrese s https; na
   místní adrese použij mikrofon na klávesnici telefonu.
+- **Povídání nahlas:** klepni na vlnky v prázdném poli zprávy a mluv. Parťák po každé odpovědi zase poslouchá. Klepnutím na lištu mu skočíš do řeči,
+  slovem „konec“ skončíš. Mikrofon se sám vypne po půl minutě ticha, po zhasnutí telefonu a u karty s heslem nebo potvrzením neposlouchá. Funguje
+  v Chrome, Edge a Safari na adrese s https; aplikace Home Assistant místo toho otevře své hlasové okno. Každá věta je jedna zpráva.
 - **Čtení nahlas:** tlačítkem s reproduktorem ti parťák říká, co dělá, a přečte odpověď. S PRO přirozeným hlasem (asi 1 kredit za 330
   znaků), jinak nejlepším hlasem telefonu nebo domu. Když začneš psát nebo mluvit, zmlkne.
 - **Povely hlasem:** jednoduchý povel vyřídí dům sám, hned a bez internetu. Nerozumí skloňovaným názvům? Napiš „přidej přezdívky pro hlas“.
@@ -603,6 +606,10 @@ allowed to be opened by voice. The app offers to hide them. Small models speak p
 
 - **Dictating:** the **Speak** button turns your speech into a message (with PRO or credits). Browsers only allow the microphone on an https
   address; on a local address use the microphone on your phone's keyboard.
+- **Talking out loud:** tap the waves in the empty message field and speak. After each answer the buddy listens again. Tap the bar to interrupt it, say
+  “goodbye” to end. The microphone turns off after half a minute of silence and when the phone locks, and it doesn't listen while a password or
+  confirmation card is waiting. It works in Chrome, Edge and Safari on an https address; the Home Assistant app opens its own voice window instead.
+  Each thing you say is one message.
 - **Reading aloud:** with the speaker button the buddy tells you what it's doing and reads the answer. With PRO in a natural voice (about 1 credit per
   330 characters), otherwise in the best voice your phone or home has. It goes quiet when you start writing or speaking.
 - **Voice commands:** your home handles a simple command by itself, instantly and offline. Doesn't it understand Czech inflected names? Write “add

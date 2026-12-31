@@ -1,5 +1,21 @@
 # Co je nového · What's new
 
+## 0.9.158
+
+**Česky**
+
+- **Povídání nahlas:** klepni na vlnky v poli zprávy a povídej si s parťákem bez dalšího klepání. Poslouchá, odpoví nahlas a zase poslouchá. Do řeči
+  mu skočíš klepnutím na lištu, skončíš slovem „konec“ nebo tlačítkem. Mikrofon se sám vypne po půl minutě ticha, a když zhasneš telefon.
+- **Hlasové okno a hlasová zařízení:** když se parťák na něco zeptá, hned poslouchá odpověď. Začne to platit po dalším restartu Home Assistantu.
+
+**English**
+
+- **Talking out loud:** tap the waves in the message field and talk with the buddy without tapping again. It listens, answers out loud and listens
+  again. Tap the bar to interrupt it; say “goodbye” or use the button to end. The microphone turns off after half a minute of silence and when you
+  lock the phone.
+- **Voice window and voice devices:** when the buddy asks you something, it listens for the answer right away. This takes effect after the next
+  Home Assistant restart.
+
 ## 0.9.157
 
 **Česky**
