@@ -88,6 +88,9 @@ U delší práce vidíš, co zrovna dělá. Zastavíš ho tlačítkem **Stop** a
 počká ve frontě. Nemusíš u toho sedět: když odpověď nikdo nevidí, přijde jako oznámení na telefon toho, kdo se ptal, a klepnutím se
 vrátíš do domu. Vypnout to jde v **Upozornění → Zprávy od parťáka**.
 
+**Heslo nikdy nepiš do zprávy.** Když ho parťák potřebuje (kamera, integrace, stránka zařízení), ukáže v rozhovoru kartu **Bezpečné zadání
+hesla**. Co do ní napíšeš, jde rovnou do domu a použije se jen k tomu, co je na kartě. Parťák ani cloud ho neuvidí.
+
 Navrženou odpověď vložíš do pole kliknutím, na počítači i šipkou doprava, a před odesláním k ní můžeš něco dopsat.
 
 **Dlouhodobé sledování.** Parťák navrhne, co, jak často a do kdy bude hlídat, a na kartě uvidíš odhad kreditů. Začne až po potvrzení. Čísla
@@ -456,6 +459,9 @@ the `share/chytrejdum` folder and the buddy reads them when you mention them. Sa
 With longer jobs you see what it's working on. Stop it with **Stop**; whatever is already done stays. You can write the next message
 right away, it waits in the queue. You don't have to sit there: when nobody sees the reply, it arrives as a notification on the phone of
 whoever asked, and a tap takes you back. Turn it off under **Alerts → Messages from the buddy**.
+
+**Never write a password into a message.** When the buddy needs one (a camera, an integration, a device's page), it shows a **Secure password
+entry** card in the chat. What you type goes straight to your home and is used only for what the card says. Neither the buddy nor the cloud sees it.
 
 Click a suggested reply to put it into the text field (on a computer the right arrow works too) and add to it before you send it.
 

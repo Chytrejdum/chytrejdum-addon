@@ -1,5 +1,27 @@
 # Co je nového · What's new
 
+## 0.9.157
+
+**Česky**
+
+- **Bezpečné zadání hesla:** když parťák potřebuje heslo ke kameře, k integraci nebo na stránku zařízení, ukáže v rozhovoru kartu s políčkem.
+  Heslo jde rovnou do domu a parťák ani cloud ho neuvidí, dozví se jen, jestli fungovalo.
+- **Rychlost čtení:** čte se o něco rychleji a tempo si přepneš tlačítkem vedle reproduktoru.
+- **Míň řečí:** obecné popisky jako „Dívám se na zařízení“ se už nečtou a parťák nezačíná každou odpověď slovem „Jasně“.
+- **Povahy, které jsou poznat:** nová výchozí povaha **Neutrální** a přepracované ostatní. Hravý umí vtipkovat a vtipy neopakuje, u vážných věcí
+  zůstává vážný. Kdo má povahu nebo hlas nastavené, tomu zůstanou.
+- Když parťák připraví jen kartu a nic k ní nenapíše, řekne to rovnou.
+
+**English**
+
+- **Secure password entry:** when the buddy needs a password for a camera, an integration or a device's page, it shows a card with a field in the
+  chat. The password goes straight to your home; neither the buddy nor the cloud sees it, only whether it worked.
+- **Reading speed:** it reads a little faster, and a button next to the speaker changes the pace.
+- **Less chatter:** general labels such as “Looking at devices” are no longer read aloud, and the buddy doesn't start every reply with “Sure”.
+- **Personalities you can tell apart:** a new default, **Neutral**, and the others reworked. Playful can joke without repeating itself and stays
+  serious when it matters. If you have already chosen a personality or voice, it stays.
+- When the buddy prepares only a card and writes nothing with it, it says so directly.
+
 ## 0.9.156
 
 **Česky**
