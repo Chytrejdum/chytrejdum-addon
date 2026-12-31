@@ -2,85 +2,93 @@
 
 **Česky** · [English](#english)
 
-Parťák, který ti chytrou domácnost nastaví podle toho, co mu napíšeš. Místo YAML a hledání entit stačí věta:
+**Parťák, který se ti postará o dům. A ty určuješ, co smí.**
+
+Napíšeš mu obyčejnou větu a on to v Home Assistantu nastaví. Bez YAML a hledání entit:
 
 > „Rozsviť v noci tlumeně chodbu, když se otevřou dveře.“
+>
+> „Proč nefunguje čidlo v koupelně?“
+>
+> „Připomeň mi za rok revizi kotle.“
 
-Parťák najde správná zařízení, udělá zálohu, vytvoří automatizaci a ukáže ti, co změnil. Vrátit to jde v Historii změn.
-
-K tomu přidá do postranního panelu aplikaci, kde máš celý dům na pár přehledných stránkách.
+K tomu dostaneš aplikaci v postranním panelu, kde máš celý dům na pár přehledných stránkách: zařízení, kamery, zálohy, hesla
+i termíny.
 
 [![Přidat repozitář do Home Assistantu](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fchytrejdum%2Fchytrejdum-addon)
 
-## Co dostaneš
+Víc obrázků a cen je na [chytrejdum.cz/doplnek](https://www.chytrejdum.cz/doplnek/).
 
-| Část | Co umí |
+## S čím ti pomůže
+
+| | |
 |---|---|
-| **Parťák** | Nastavení větou: automatizace, místnosti, ovládací panely, kamery, Zigbee, doplňky. Hledání a oprava závad. |
-| **Zařízení** | Přidání krok za krokem (Zigbee, Wi-Fi, Matter, ESP), hlídač baterií a odpojených zařízení, úklid. |
-| **Kamery** | Hledání kamer v síti, silná hesla místo výchozích, záznam a rozpoznávání osob, aut a zvířat (Frigate). |
-| **Automatizace** | Seznam s vysvětlením, co která dělá; úpravy slovy. |
-| **Ovládací panely** | Panel na telefon, tablet nebo na zeď; centrální tablet. |
-| **Správce domu** | Vyfoť účtenku, smlouvu nebo revizi – údaje se vyčtou samy a termín ti dům připomene. Nákup a zásoby. |
-| **Hesla a soukromí** | Šifrovaný trezor hesel, přehled, kam odcházejí tvá data, a co smí parťák udělat sám. |
-| **Síť** | Správa routeru MikroTik (Wi-Fi, zařízení, doporučený firewall); u jiných routerů průvodce. |
-| **Systém** | Zálohy se šifrováním a obnovou, aktualizace, úložiště, virtuální stroje na Proxmoxu. |
-| **Historie změn** | Jeden řádek za každou změnu a tlačítko Vrátit. |
+| **Automatizace a scény** | Vytvoří je z tvé věty, upraví a vysvětlí i ty staré, ve kterých už se nevyznáš. |
+| **Ovládací panely** | Panel na telefon, tablet nebo na zeď. Upraví i karty, které máš hotové. |
+| **Zařízení** | Provede tě přidáním (Zigbee, Wi-Fi, Matter, ESP), pohlídá baterie a najde, co už v domě nežije. |
+| **Když něco nejde** | Projde zařízení, integrace i protokoly, řekne ti, kde je chyba, a nabídne opravu. |
+| **Kamery** | Najde je, dá jim silné heslo a nastaví záznam s rozpoznáváním osob, aut a zvířat (Frigate). |
+| **Zálohy a aktualizace** | Noční zálohy, šifrování i kopii mimo počítač zapneš pár kliknutími. Aktualizuje až po záloze. |
+| **Starosti kolem domu** | Vyfotíš účtenku, smlouvu nebo revizi a termín ti připomene. Pohlídá nákup, zásoby i svoz odpadu. |
+| **Energie** | Přehled spotřeby, spotřebiče na přebytky ze solárů nebo v levných hodinách. |
+| **Síť** | Správa routeru MikroTik. U jiných značek ti poradí, co kde nastavit. |
+| **Proxmox** | Virtuální stroje, jejich zálohy, aktualizace a místo na disku. |
 
-Které části chceš v menu, si vybereš při prvním spuštění a kdykoli to změníš.
+Co nejde zařídit na dálku, s tím tě provede krok za krokem. A když něco neumí, řekne to.
 
-## Co potřebuješ
+## Kolik mu toho dovolíš
 
-- Home Assistant OS nebo Supervised (instalace s doplňky), počítač **amd64** nebo **aarch64**.
-- Správcovský účet v Home Assistantu – aplikaci otevře jen správce.
-- Pro parťáka a přístup na dálku účet na [moje.chytrejdum.cz](https://moje.chytrejdum.cz). Doma všechno funguje i bez něj.
+U každé oblasti nastavíš jednu ze tří poloh: **smí sám**, **jen s potvrzením**, nebo **nesmí** (u zámků, alarmu a vrat jen poslední dvě). Hlídá to doplněk, takže to parťák obejít nemůže.
+Na začátku je to takhle:
+
+| Udělá sám | Nejdřív se zeptá |
+|---|---|
+| světla, topení, žaluzie, scény | zámky, alarm, vrata a brány |
+| automatizace a ovládací panely | nastavení kamerového záznamu |
+| zařízení, místnosti a kamery | síť a router |
+| energie, připomínky, doklady, nákup | systém, doplňky, aktualizace a obnova |
+| | Proxmox |
+
+- **Na velké věci se zeptá vždycky:** odemknutí, vypnutí alarmu, otevření vrat, změna internetu nebo Wi-Fi, návrat ke starší záloze, odebrání zařízení nebo integrace, vypnutí virtuálního stroje.
+- **Vidíš, co udělal.** Historie změn ukazuje kdo, kdy a co změnil. Běžné změny vrátíš jedním tlačítkem, i bez internetu. Vrátit nejde ruční režim
+  na cizí stránce, příkaz v konzoli Proxmoxu a to, co už proběhlo (odeslaná zpráva, otevřená vrata).
+- **Víš, co odchází z domu.** Stránka Hesla a soukromí ukazuje, kam jdou zálohy, snímky z kamer a zprávy parťákovi. Podrobně
+  v [zásadách zpracování osobních údajů](https://www.chytrejdum.cz/soukromi/).
+- **Dům běží i bez cloudu.** Aplikace, zálohy, obnova i vrácení změn fungují doma.
+- **Je to umělá inteligence** a může se splést. Důležité informace si ověř.
 
 ## Instalace
 
-1. Klikni na tlačítko výše, nebo otevři **Nastavení → Doplňky → Obchod s doplňky → ⋮ → Repozitáře** a přidej
-   `https://github.com/chytrejdum/chytrejdum-addon`.
-2. Najdi **Chytrej dům**, nainstaluj a spusť.
-3. Zapni **Zobrazit na postranním panelu**.
+Potřebuješ Home Assistant OS (nebo starší instalaci Supervised s aplikacemi), počítač **amd64** nebo **aarch64** a účet správce.
 
-## První kroky
+1. Klikni na tlačítko výše, nebo otevři **Nastavení → Aplikace → Nainstalovat aplikaci → ⋮ → Úložiště** a přidej
+   `https://github.com/chytrejdum/chytrejdum-addon`. (Ve verzi starší než 2026.2: Doplňky → Obchod s doplňky.)
+2. Najdi **Chytrej dům**, nainstaluj ho, spusť a zapni **Zobrazit v postranním panelu**.
+3. Otevři ho, zaškrtni části, které chceš používat, a pojmenuj si parťáka.
+4. V **Účet a doplňky** připoj dům k účtu na [moje.chytrejdum.cz](https://moje.chytrejdum.cz). Klikneš na **Připojit k účtu**, přihlásíš se e-mailem a potvrdíš. Žádný kód neopisuješ.
+5. Napiš třeba: „Projdi mi dům a řekni, co je potřeba.“
 
-1. Otevři **Chytrej dům** v postranním panelu a zaškrtni části, které chceš používat.
-2. Pojmenuj si parťáka.
-3. V **Účet a doplňky** připoj dům ke svému účtu – jedním kliknutím, bez opisování kódu.
-4. Napiš parťákovi, co chceš nastavit.
+Tvoje zařízení, automatizace a panely zůstanou, jak jsou. Nastavení doplněk mění, jen když o to požádáš. Sám udělá jen dvě drobnosti:
+uloží do domácího systému soubory své hlasové linky (zapneš si ji až ty) a integraci, která přestane fungovat, zkusí znovu načíst (vypneš
+to v **Systém → Údržba → Kontrola problémů**).
 
-Tvoje stávající zařízení, automatizace a panely uvidíš hned. Doplněk sám od sebe nic nemění – jen na tvůj pokyn.
-
-**Nastavuje ti to technik?** V **Účet a doplňky → Dočasný účet technika** mu vytvoříš kód na pár hodin až týden.
-Parťák pak běží na jeho účet a jeho kredity, ne na tvoje. Dům zůstává tvůj, technik se k němu přes účet
-nedostane a připojení skončí samo – nebo ho kdokoli z vás ukončí, technik i na dálku z webu.
+**Nastavuje ti dům technik?** V **Účet a doplňky → Dočasný účet technika** mu vytvoříš kód na 2 hodiny až týden. Parťák pak čerpá jeho
+kredity, ne tvoje, a dům zůstává tvůj.
 
 ## Kolik to stojí
 
-- **Zdarma:** všechny stránky aplikace a základní parťák pro jednoduché ovládání („zhasni v kuchyni“).
-- **Placená AI:** složitější nastavení, čtení fotek a dokladů, paměť. Platí se AI kredity – jsou v balíčku PRO,
-  nebo se dají dokoupit jednorázově a nepropadají.
-- **PRO:** navíc přístup na dálku na vlastní adrese, hlasové ovládání a napojení jiné AI.
+- **Zdarma:** všechny stránky aplikace a základní parťák na jednoduché povely, i bez účtu.
+- **AI kredity:** parťák, který nastavuje, hledá závady, čte fotky a doklady a pamatuje si, co máš rád. Dokoupíš je jednorázově a nepropadají.
+- **PRO:** 1 000 kreditů každý měsíc, přístup na dálku na vlastní adrese, přirozený hlas a ruční režim.
+- **Vlastní AI:** Ollama doma nebo klíč k OpenAI, Googlu, Anthropic či OpenRouteru. Bez kreditů ovládá zařízení a odpovídá na otázky.
 
-Aktuální ceny jsou na [chytrejdum.cz](https://www.chytrejdum.cz).
+Ceny jsou na [chytrejdum.cz](https://www.chytrejdum.cz/balicky/).
 
-## Bezpečí a soukromí
+## Dokumentace a podpora
 
-- **Změny jdou vrátit.** Co parťák udělá běžnými nástroji, vrátíš v Historii změn, i bez internetu. Výjimka je ruční režim
-  na cizí stránce, příkaz v konzoli Proxmoxu a to, co už proběhlo (odeslaná zpráva, otevřená vrata).
-- **Zámky, alarm, vrata, síť a systém čekají na tvoje potvrzení.** Co smí parťák sám, si nastavíš po oblastech.
-- **Parťák je umělá inteligence** a může se splést – důležité informace si ověř.
-- **Dům funguje bez cloudu.** Zálohy, obnova i vrácení změn běží lokálně.
-- **Víš, co odchází ven.** Stránka Hesla a soukromí ukazuje, kam jdou zálohy, snímky z kamer a rozhovory s parťákem.
-  Podrobně v [zásadách zpracování osobních údajů](https://www.chytrejdum.cz/soukromi/).
-- Doplněk potřebuje rozsáhlá oprávnění (správa doplňků, záloh a nastavení). Přesný seznam a důvody jsou
-  v [dokumentaci](chytrejdum/DOCS.md#co-doplněk-smí).
-
-## Nápověda a podpora
-
-- Dokumentace doplňku: [chytrejdum/DOCS.md](chytrejdum/DOCS.md)
-- Návody: [chytrejdum.cz/napoveda](https://www.chytrejdum.cz/napoveda/)
-- Dotazy a chyby: přímo z aplikace (**Účet a doplňky → Napsat nám**) nebo na info@chytrejdum.cz
+- [Dokumentace doplňku](chytrejdum/DOCS.md), včetně [seznamu oprávnění](chytrejdum/DOCS.md#co-doplněk-smí) a proč je potřebuje
+- [Návody krok za krokem](https://www.chytrejdum.cz/napoveda/)
+- Dotazy a chyby: v aplikaci **Nápověda a podpora**, nebo info@chytrejdum.cz
 
 Chytrej dům je nezávislý projekt. Není spojen s projektem Home Assistant ani s Nabu Casa.
 
@@ -88,90 +96,92 @@ Chytrej dům je nezávislý projekt. Není spojen s projektem Home Assistant ani
 
 ## English
 
-A buddy that sets up your smart home from what you tell it. No YAML, no hunting for entities – just a sentence:
+**A buddy that looks after your home. And you decide what it may do.**
 
-> "Dim the hallway light at night when the door opens."
+Write a plain sentence and it sets things up in Home Assistant. No YAML, no hunting for entities:
 
-The buddy finds the right devices, makes a backup, creates the automation and shows you what it changed.
-You can revert it in Change history.
+> “Dim the hallway light at night when the door opens.”
+>
+> “Why isn't the bathroom sensor working?”
+>
+> “Remind me about the boiler inspection in a year.”
 
-It also adds an app to the sidebar with your whole home on a few clear pages.
+You also get an app in the sidebar with your whole home on a few clear pages: devices, cameras, backups, passwords and deadlines.
 
-[![Add repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fchytrejdum%2Fchytrejdum-addon)
+[![Add the repository to Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fchytrejdum%2Fchytrejdum-addon)
 
-### What you get
+There's more at [chytrejdum.cz/en/add-on](https://www.chytrejdum.cz/en/add-on/).
 
-| Part | What it does |
+### How it helps
+
+| | |
 |---|---|
-| **Buddy** | Setup in plain words: automations, rooms, dashboards, cameras, Zigbee, add-ons. Finds and fixes faults. |
-| **Devices** | Step-by-step adding (Zigbee, Wi-Fi, Matter, ESP), battery and offline-device watch, clean-up. |
-| **Cameras** | Camera discovery, strong passwords instead of defaults, recording and person, car and animal detection (Frigate). |
-| **Automations** | A list that explains what each one does; edits in plain words. |
-| **Dashboards** | A dashboard for a phone, a tablet or the wall; central tablet. |
-| **House manager** | Take a photo of a receipt, contract or inspection report – the data is read for you and your home reminds you of the deadline. Shopping and pantry. |
-| **Passwords and privacy** | An encrypted password vault, an overview of where your data goes, and what the buddy may do on its own. |
-| **Network** | MikroTik router management (Wi-Fi, devices, recommended firewall); a guide for other routers. |
-| **System** | Backups with encryption and restore, updates, storage, virtual machines on Proxmox. |
-| **Change history** | One line per change and a Revert button. |
+| **Automations and scenes** | Builds them from your sentence, edits them and explains the old ones you've lost track of. |
+| **Dashboards** | A panel for your phone, tablet or wall. It can edit the cards you already have, too. |
+| **Devices** | Walks you through adding them (Zigbee, Wi-Fi, Matter, ESP), watches batteries and finds the ones that are long gone. |
+| **When something isn't working** | Goes through devices, integrations and logs, tells you what's wrong and offers a fix. |
+| **Cameras** | Finds them, gives them strong passwords and sets up recording with person, car and animal detection (Frigate). |
+| **Backups and updates** | Nightly backups, encryption and a copy off the machine take a few clicks. Updates only after a backup. |
+| **Household chores** | Take a photo of a receipt, contract or inspection report and it reminds you in time. Tracks shopping, pantry and bin days. |
+| **Energy** | A consumption overview, appliances running on solar surplus or in cheap hours. |
+| **Network** | Manages a MikroTik router. For other brands it tells you what to set and where. |
+| **Proxmox** | Virtual machines, their backups, updates and disk space. |
 
-You choose which parts appear in the menu on first start and can change it any time.
+If something has to be done by hand, it walks you through it. And if it can't do something, it says so.
 
-### What you need
+### How much you let it do
 
-- Home Assistant OS or Supervised (an installation with add-ons), an **amd64** or **aarch64** machine.
-- An administrator account in Home Assistant – only an administrator can open the app.
-- For the buddy and remote access, an account at [moje.chytrejdum.cz](https://moje.chytrejdum.cz).
-  Everything at home works without it.
+You set each area to one of three positions: **on its own**, **only with my OK** or **not allowed** (locks, the alarm and gates have only the last two). The add-on enforces it, so the buddy can't get
+around it. This is how it starts:
+
+| Does it on its own | Asks first |
+|---|---|
+| lights, heating, blinds, scenes | locks, alarm, garage doors and gates |
+| automations and dashboards | camera recording settings |
+| devices, rooms and cameras | network and router |
+| energy, reminders, documents, shopping | system, add-ons, updates and restore |
+| | Proxmox |
+
+- **It always asks about the big things:** unlocking, disarming the alarm, opening a gate, changing the internet or Wi-Fi, going back to an older backup, removing a device or an integration, shutting down a virtual
+  machine.
+- **You see what it did.** Change history shows who changed what and when. Everyday changes are undone with one button, even offline. What can't be undone:
+  manual mode on another device's page, a command in the Proxmox console and things that already happened (a sent message, an opened gate).
+- **You know what leaves your home.** The Passwords and privacy page shows where your backups, camera stills and messages to the buddy go. Details are in the
+  [privacy policy](https://www.chytrejdum.cz/en/privacy/).
+- **Your home runs without the cloud.** The app, backups, restoring and undoing changes all work at home.
+- **It's an AI** and it can make mistakes. Double-check anything important.
 
 ### Installation
 
-1. Click the button above, or open **Settings → Add-ons → Add-on store → ⋮ → Repositories** and add
-   `https://github.com/chytrejdum/chytrejdum-addon`.
-2. Find **Chytrej dům**, install and start it.
-3. Turn on **Show in sidebar**.
+You need Home Assistant OS (or an older Supervised installation with apps), an **amd64** or **aarch64** machine and an administrator account.
 
-### First steps
+1. Click the button above, or open **Settings → Apps → Install app → ⋮ → Repositories** and add
+   `https://github.com/chytrejdum/chytrejdum-addon`. (Before version 2026.2: Add-ons → Add-on store.)
+2. Find **Chytrej dům**, install it, start it and turn on **Show in sidebar**.
+3. Open it, tick the parts you want to use and name your buddy.
+4. In **Account and add-ons**, link your home to your account at [moje.chytrejdum.cz](https://moje.chytrejdum.cz). Click **Connect to the account**, sign in by e-mail and confirm. There's no code to copy.
+5. Try writing: “Go through my home and tell me what needs attention.”
 
-1. Open **Chytrej dům** in the sidebar and tick the parts you want to use.
-2. Name your buddy.
-3. In **Account and add-ons**, link the home to your account – one click, no code to copy.
-4. Tell the buddy what you want to set up.
+Your devices, automations and dashboards stay as they are. The add-on changes settings only when you ask. By itself it only does two small things: it
+stores the files for its voice line in the home system (you turn the voice line on yourself), and it tries to reload an integration that stops working
+(turn this off in **System → Maintenance → Problem check**).
 
-Your existing devices, automations and dashboards show up right away. The add-on changes nothing on its own –
-only when you ask.
+**Is a technician setting up your home?** In **Account and add-ons → Temporary technician account** you create a code for them, valid for 2 hours up to a week. The
+buddy then uses their credits, not yours, and the home stays yours.
 
-**Is a technician setting it up?** In **Account and add-ons → Temporary technician account** you create a code
-valid from a few hours up to a week. The buddy then runs on the technician's account and credits, not yours.
-The home stays yours, the technician gets no access to it through the account, and the connection ends on its
-own – or either of you ends it, the technician also remotely from the web.
+### What it costs
 
-### Pricing
+- **Free:** every page of the app and a basic buddy for simple commands, even without an account.
+- **AI credits:** the buddy that sets things up, tracks down faults, reads photos and documents and remembers what you like. A one-off top-up that never expires.
+- **PRO:** 1,000 credits every month, remote access at your own address, a natural voice and manual mode.
+- **Your own AI:** Ollama at home or a key for OpenAI, Google, Anthropic or OpenRouter. Without credits it controls devices and answers questions.
 
-- **Free:** all pages of the app and a basic buddy for simple control ("turn off the kitchen light").
-- **Paid AI:** more complex setup, reading photos and documents, memory. Paid with AI credits – included in PRO,
-  or bought once and never expiring.
-- **PRO:** adds remote access on your own address, voice control and connecting another AI.
+Prices are at [chytrejdum.cz](https://www.chytrejdum.cz/en/plans/).
 
-Current prices are at [chytrejdum.cz/en](https://www.chytrejdum.cz/en/).
+### Documentation and support
 
-### Safety and privacy
-
-- **Changes can be reverted.** What the buddy does with the standard tools can be undone in Change history, even offline.
-  The exceptions are manual mode on another device's page, a Proxmox console command and things that already happened
-  (a sent message, an opened gate).
-- **Locks, alarm, gates, network and system wait for your confirmation.** You set what the buddy may do on its own, area
-  by area.
-- **The buddy is an artificial intelligence** and can make mistakes – check anything important.
-- **Your home works without the cloud.** Backups, restore and reverting run locally.
-- **You know what leaves your home.** The Passwords and privacy page shows where backups, camera stills and
-  conversations with the buddy go. Details are in the [privacy policy](https://www.chytrejdum.cz/en/privacy/).
-- The add-on needs broad permissions (managing add-ons, backups and settings). The exact list and the reasons
-  are in the [documentation](chytrejdum/DOCS.md#what-the-add-on-can-access).
-
-### Help and support
-
-- Add-on documentation: [chytrejdum/DOCS.md](chytrejdum/DOCS.md)
-- Guides: [chytrejdum.cz/napoveda](https://www.chytrejdum.cz/napoveda/)
-- Questions and bugs: from the app (**Account and add-ons → Write to us**) or info@chytrejdum.cz
+- [Add-on documentation](chytrejdum/DOCS.md#english), including the [list of permissions](chytrejdum/DOCS.md#what-the-add-on-can-access) and why it needs them
+- [Step-by-step guides](https://www.chytrejdum.cz/en/help/)
+- Questions and bugs: **Help and support** in the app, or info@chytrejdum.cz
 
 Chytrej dům is an independent project. It is not affiliated with the Home Assistant project or Nabu Casa.
