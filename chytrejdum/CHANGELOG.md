@@ -1,5 +1,15 @@
 # Co je nového · What's new
 
+## 0.9.160
+
+**Česky**
+
+- Obsahově stejné vydání jako 0.9.159, jen pod novým číslem. Nic nového nastavovat nemusíš.
+
+**English**
+
+- The same release as 0.9.159 under a new number. There is nothing new to set up.
+
 ## 0.9.159
 
 **Česky**

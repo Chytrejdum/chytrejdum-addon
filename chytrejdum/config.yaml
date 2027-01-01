@@ -2,7 +2,7 @@
 # Plná práva jako na krabičce (doplňky, zálohy, aktualizace, kamery, Zigbee); změny jen na pokyn uživatele,
 # rizikové s potvrzením – samo od sebe nastavení systému nemění (agent/chytrejdum_agent/addon.py).
 name: Chytrej dům
-version: "0.9.159"
+version: "0.9.160"
 slug: chytrejdum
 description: "AI osobní parťák do Home Assistantu. Jednoduchá správa a ovládání chytré domácnosti s důrazem na soukromí dat a vlastní kontrolu. Přehledné a užitečné funkce pro celou domácnost na jednom místě. · A personal AI buddy for Home Assistant. Simple management and control of your smart home, with an emphasis on data privacy and staying in control. Clear, useful features for the whole household in one place."
 url: https://www.chytrejdum.cz/doplnek/
