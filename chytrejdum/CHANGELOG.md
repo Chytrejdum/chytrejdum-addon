@@ -1,5 +1,29 @@
 # Co je nového · What's new
 
+## 0.9.159
+
+**Česky**
+
+- **Hlas doma jedním krokem:** napiš „zapni hlas doma“, jednou potvrď a zbytek se dotáhne sám: Whisper, Piper, parťák v hlasovém okně i rozhovor.
+  Nakonec dům vyzkouší, že převod řeči opravdu funguje, a když ne, řekne proč. Stejná věta opraví i hlas, který přestal fungovat.
+- **Čeština, které Whisper rozumí:** nový model mívá v našem měření špatně jen asi každé desáté slovo, dřívější víc než každé druhé. Kdo už hlas doma
+  má, napíše „zapni hlas doma“ znovu. Stáhne se asi 1 GB a převod řeči potřebuje asi 1 GB paměti.
+- **Rozhovor v aplikaci Home Assistant:** hlasové okno po každé odpovědi zase poslouchá. Skončíš slovem „konec“ nebo tichem.
+- **Rozhovor na telefonu:** s otevřenou klávesnicí je ruční režim jen jeden řádek a na rozhovor zbude místo.
+- **Co je nové:** po odpovědi z více zpráv zůstaneš na první nepřečtené, nové zprávy jsou označené a tlačítko ukáže, kolik jich níž ještě čeká.
+
+**English**
+
+- **Voice at home in one step:** write “turn on voice at home”, confirm once and the rest finishes by itself: Whisper, Piper, the buddy in the voice
+  window and the conversation. At the end your home checks that speech recognition really works and tells you why if it doesn't. The same sentence
+  also repairs voice that stopped working.
+- **Czech that Whisper understands:** in our tests the new model gets about one Czech word in ten wrong; the previous one got more than half wrong. If you
+  already have voice at home, write “turn on voice at home” again. It downloads about 1 GB, and speech recognition needs about 1 GB of memory.
+- **Conversation in the Home Assistant app:** the voice window listens again after every answer. Say “goodbye” or stay silent to end.
+- **Chat on the phone:** with the keyboard open, manual mode shrinks to one line and leaves room for the chat.
+- **What's new in the chat:** after a reply in several messages you stay at the first unread one, new messages are marked, and a button shows how many
+  are waiting below.
+
 ## 0.9.158
 
 **Česky**

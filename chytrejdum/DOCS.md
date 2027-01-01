@@ -227,9 +227,14 @@ povolené otevírat hlasem. Aplikace ti je nabídne skrýt. Malé modely mluví 
 - **Čtení nahlas:** tlačítkem s reproduktorem ti parťák říká, co dělá, a přečte odpověď. S PRO přirozeným hlasem (asi 1 kredit za 330
   znaků), jinak nejlepším hlasem telefonu nebo domu. Když začneš psát nebo mluvit, zmlkne.
 - **Povely hlasem:** jednoduchý povel vyřídí dům sám, hned a bez internetu. Nerozumí skloňovaným názvům? Napiš „přidej přezdívky pro hlas“.
-- **Hlas doma:** napiš „zapni hlas doma“. Přidá dva oficiální doplňky (Whisper rozumí řeči, Piper mluví), nastaví je na češtinu
-  a zvuk pak dům neopustí. Mluvit můžeš z aplikace v telefonu, z tabletu nebo z hlasového zařízení, i na místní adrese. Na slabším
-  počítači to trvá pár vteřin; parťák nabídne rychlejší model. Vrácením změny se všechno odinstaluje.
+- **Hlas doma:** napiš „zapni hlas doma“ a jednou potvrď. Dům sám přidá dva oficiální doplňky (Whisper rozumí řeči, Piper mluví), nastaví češtinu,
+  dá do hlasového okna parťáka a vyzkouší, že převod řeči funguje. Domácí systém se přitom může jednou restartovat. Stáhne se asi 1 GB
+  a převod řeči potřebuje asi 1 GB paměti. Zvuk pak dům neopustí. Mluvit můžeš z aplikace v telefonu, z tabletu nebo z hlasového zařízení,
+  i na místní adrese. Vrácením změny se všechno odinstaluje.
+- **Rozhovor v hlasovém okně:** okno v aplikaci po každé odpovědi zase poslouchá. Skončíš slovem „konec“ nebo tichem. Nechceš to? Napiš „vypni rozhovor
+  v hlasovém okně“. Hlasová zařízení v pokoji poslouchají znovu jen po otázce, aby parťákovi neodpovídala televize.
+- **Když telefon hlásí „speech-to-text failed“:** nefunguje převod řeči na text. Napiš „oprav hlas doma“, parťák zjistí proč. Častá příčina je virtuální
+  počítač se starým typem procesoru; v Proxmoxu mu nastav typ „host“.
 
 ## Co odchází z domu
 
@@ -614,9 +619,14 @@ allowed to be opened by voice. The app offers to hide them. Small models speak p
   330 characters), otherwise in the best voice your phone or home has. It goes quiet when you start writing or speaking.
 - **Voice commands:** your home handles a simple command by itself, instantly and offline. Doesn't it understand Czech inflected names? Write “add
   nicknames for voice”.
-- **Voice at home:** write “turn on voice at home”. It adds two official add-ons (Whisper understands speech, Piper speaks), sets them to
-  Czech, and the audio then never leaves your home. Talk to it from the app on your phone, a tablet or a voice device, even on a local
-  address. It takes a few seconds on a slower computer; the buddy offers a faster model. Reverting the change uninstalls everything.
+- **Voice at home:** write “turn on voice at home” and confirm once. Your home adds two official add-ons (Whisper understands speech, Piper speaks),
+  sets your language, puts the buddy into the voice window and checks that speech recognition works. The home system may restart once. It downloads
+  about 1 GB, and speech recognition needs about 1 GB of memory. The audio then never leaves your home. Talk to it from the app on your phone,
+  a tablet or a voice device, even on a local address. Reverting the change uninstalls everything.
+- **Conversation in the voice window:** the window in the app listens again after every answer. Say “goodbye” or stay silent to end. Don't want it? Write
+  “turn off the conversation in the voice window”. Voice devices in rooms listen again only after a question, so the TV doesn't talk to the buddy.
+- **When the phone says “speech-to-text failed”:** speech recognition isn't working. Write “repair voice at home” and the buddy finds out why. A common
+  cause is a virtual machine with an old CPU type; in Proxmox set its type to “host”.
 
 ### What leaves your home
 
