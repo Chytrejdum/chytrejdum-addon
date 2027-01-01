@@ -1,5 +1,26 @@
 # Co je nového · What's new
 
+## 0.9.161
+
+**Česky**
+
+- **Diktování přímo v chatu i v aplikaci Home Assistant:** mikrofon už neotevírá hlasové okno Home Assistantu. Mluvíš rovnou do rozhovoru s parťákem,
+  řeč převede tvůj dům a text se objeví v poli. Zkontroluješ ho a odešleš. Potřebuješ zapnutý hlas doma (napiš „zapni hlas doma“) a adresu s https.
+- **Na místní adrese bez https** otevře mikrofon rovnou klávesnici telefonu, abys mohl diktovat mikrofonem na ní.
+- **Povídání nahlas** (vlnky) funguje stejně i v aplikaci Home Assistant.
+- **Starší model řeči:** když ti dům rozumí hůř, než by mohl, parťák to řekne a poradí, jak stáhnout lepší.
+- **Aktualizace:** když je aktualizace už hotová nebo se Home Assistant restartuje, aplikace to řekne. Dřív hlásila, že se ji nepovedlo spustit.
+
+**English**
+
+- **Dictating right in the chat, in the Home Assistant app too:** the microphone no longer opens Home Assistant's voice window. You speak straight into
+  the chat with the buddy, your home turns it into text and puts it in the field. You check it and send it. You need voice at home turned on (write
+  “turn on voice at home”) and an https address.
+- **On a local address without https** the microphone opens your phone's keyboard, so you can dictate with the microphone on it.
+- **Talking out loud** (the waves) works the same way in the Home Assistant app.
+- **Older speech model:** when your home understands you worse than it could, the buddy says so and tells you how to get a better one.
+- **Updates:** when an update is already installed or Home Assistant is restarting, the app says so. It used to say the update couldn't be started.
+
 ## 0.9.160
 
 **Česky**

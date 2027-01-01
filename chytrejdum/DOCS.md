@@ -219,11 +219,12 @@ povolené otevírat hlasem. Aplikace ti je nabídne skrýt. Malé modely mluví 
 
 ## Hlas
 
-- **Psaní hlasem:** tlačítkem **Mluvit** zprávu nadiktuješ (s PRO nebo s kredity). Prohlížeč pustí mikrofon jen na adrese s https; na
-  místní adrese použij mikrofon na klávesnici telefonu.
+- **Psaní hlasem:** tlačítkem **Mluvit** zprávu nadiktuješ (s PRO nebo s kredity). V aplikaci Home Assistant převádí řeč tvůj dům (připravíš ho
+  větou „zapni hlas doma“) a text ti nechá v poli ke kontrole. Mikrofon jde jen na adrese s https; na místní adrese tlačítko otevře klávesnici
+  a diktuješ mikrofonem na ní.
 - **Povídání nahlas:** klepni na vlnky v prázdném poli zprávy a mluv. Parťák po každé odpovědi zase poslouchá. Klepnutím na lištu mu skočíš do řeči,
   slovem „konec“ skončíš. Mikrofon se sám vypne po půl minutě ticha, po zhasnutí telefonu a u karty s heslem nebo potvrzením neposlouchá. Funguje
-  v Chrome, Edge a Safari na adrese s https; aplikace Home Assistant místo toho otevře své hlasové okno. Každá věta je jedna zpráva.
+  v Chrome, Edge a Safari na adrese s https, v aplikaci Home Assistant se zapnutým hlasem doma. Každá věta je jedna zpráva.
 - **Čtení nahlas:** tlačítkem s reproduktorem ti parťák říká, co dělá, a přečte odpověď. S PRO přirozeným hlasem (asi 1 kredit za 330
   znaků), jinak nejlepším hlasem telefonu nebo domu. Když začneš psát nebo mluvit, zmlkne.
 - **Povely hlasem:** jednoduchý povel vyřídí dům sám, hned a bez internetu. Nerozumí skloňovaným názvům? Napiš „přidej přezdívky pro hlas“.
@@ -247,7 +248,7 @@ Bez účtu se dům našemu cloudu jen ohlásí: identita, verze, stav připojen�
 | **Kontrola sledování** | Zadání, poznámky z minula, názvy sledovaných zařízení a souhrn jejich hodnot. V cloudu se obsah neukládá, úkoly a výsledky jsou doma, zašifrované. |
 | **Oznámení do telefonu** | Posílá je domácí systém přes službu své aplikace a servery Applu nebo Googlu. U zprávy od parťáka je v nich i začátek odpovědi, jde to vypnout. |
 | **Fotky, doklady, snímek kamery** | Přečtou se jen pro tu odpověď a do rozhovoru se neukládají. |
-| **Mluvení do mikrofonu** | Řeč převádí tvůj prohlížeč; Chrome a většina telefonů k tomu posílá zvuk svému výrobci (Google, Apple). K nám zvuk nejde. |
+| **Mluvení do mikrofonu** | Řeč převádí tvůj prohlížeč; Chrome a většina telefonů k tomu posílá zvuk svému výrobci (Google, Apple). V aplikaci Home Assistant ji převádí tvůj dům službou, kterou v něm máš nastavenou (Whisper zůstává doma, Home Assistant Cloud zvuk zpracuje u sebe). K nám zvuk nejde. |
 | **Čtení přirozeným hlasem** | Větu posílá dům přímo službě Google Cloud Text-to-Speech v EU. Google vidí i internetovou adresu (IP) domácnosti, jméno ani účet ne, a podle své dokumentace nic neukládá. My se dozvíme jen počet znaků. |
 | **Hlas doma** | Zvuk zůstane doma. Složitější přání jde parťákovi jako text. |
 | **Přístup na dálku (PRO)** | Přes Cloudflare. Spojení je šifrované, Cloudflare ho ale po cestě technicky dešifruje, i s obrazem z kamer a přihlášením. Kdo to nechce, nechá ho vypnutý. |
@@ -609,11 +610,12 @@ allowed to be opened by voice. The app offers to hide them. Small models speak p
 
 ### Voice
 
-- **Dictating:** the **Speak** button turns your speech into a message (with PRO or credits). Browsers only allow the microphone on an https
-  address; on a local address use the microphone on your phone's keyboard.
+- **Dictating:** the **Speak** button turns your speech into a message (with PRO or credits). In the Home Assistant app your home does it (get it
+  ready with “turn on voice at home”) and leaves the text in the field for you to check. The microphone only works on an https address; on a local
+  address the button opens your keyboard and you dictate with the microphone on it.
 - **Talking out loud:** tap the waves in the empty message field and speak. After each answer the buddy listens again. Tap the bar to interrupt it, say
   “goodbye” to end. The microphone turns off after half a minute of silence and when the phone locks, and it doesn't listen while a password or
-  confirmation card is waiting. It works in Chrome, Edge and Safari on an https address; the Home Assistant app opens its own voice window instead.
+  confirmation card is waiting. It works in Chrome, Edge and Safari on an https address, and in the Home Assistant app with voice at home turned on.
   Each thing you say is one message.
 - **Reading aloud:** with the speaker button the buddy tells you what it's doing and reads the answer. With PRO in a natural voice (about 1 credit per
   330 characters), otherwise in the best voice your phone or home has. It goes quiet when you start writing or speaking.
@@ -639,7 +641,7 @@ problems by type. No device names and nothing from inside your home. Otherwise:
 | **A watching check** | The task, notes from last time, the names of the watched devices and a summary of their values. The content isn't stored in the cloud; tasks and results stay at home, encrypted. |
 | **Phone notifications** | Sent by the home system through its app's service and Apple's or Google's servers. A message from the buddy includes the start of the reply; you can turn that off. |
 | **Photos, documents, a camera still** | Read only for that one answer and not saved in the conversation. |
-| **Speaking into the microphone** | Your browser turns speech into text; Chrome and most phones send the audio to their maker (Google, Apple) for that. No audio reaches us. |
+| **Speaking into the microphone** | Your browser turns speech into text; Chrome and most phones send the audio to their maker (Google, Apple) for that. In the Home Assistant app your home does it with the service you have set up (Whisper stays at home, Home Assistant Cloud processes the audio on its side). No audio reaches us. |
 | **Reading in a natural voice** | Your home sends the sentence directly to Google Cloud Text-to-Speech in the EU. Google also sees your home's internet (IP) address, but not your name or account, and according to its documentation stores nothing. We only learn the number of characters. |
 | **Voice at home** | The audio stays at home. More complex wishes go to the buddy as text. |
 | **Remote access (PRO)** | Through Cloudflare. The connection is encrypted, but Cloudflare technically decrypts it on the way, including camera pictures and sign-ins. If you don't want that, leave it off. |
