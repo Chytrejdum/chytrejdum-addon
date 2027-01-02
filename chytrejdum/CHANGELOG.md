@@ -1,5 +1,20 @@
 # Co je nového · What's new
 
+## 0.9.163
+
+**Česky**
+
+- **Internet přes telefon:** nastavuješ dům, kde ještě není internet? Napiš název a heslo hotspotu, klepni na **Připojit** a dům se na něj připojí sám.
+  Parťák i připojení k účtu pak fungují. Průvodce prvním nastavením to nabídne, když dům internet nemá, jinak je to v Účet a doplňky → Nastavení.
+- Počítač s Home Assistantem k tomu potřebuje Wi-Fi. Heslo si dům po odpojení nepamatuje a hotspot se po dni odpojí sám.
+
+**English**
+
+- **Internet through your phone:** setting up a home that has no internet yet? Type your hotspot's name and password, tap **Connect**, and your home joins
+  it by itself. The buddy and linking to an account then work. The first-run guide offers it when your home has no internet; otherwise it's in Account
+  and add-ons → Settings.
+- The computer with Home Assistant needs Wi-Fi for this. Your home forgets the password after disconnecting, and the hotspot disconnects by itself after a day.
+
 ## 0.9.162
 
 **Česky**

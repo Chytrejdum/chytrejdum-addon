@@ -287,6 +287,13 @@ Bez PRO ti adresa zůstane, jen nikam nevede. Doma všechno funguje dál.
 interní adresu místo té s http. Vede přímo na dům v domácí síti, provoz nejde
 přes internet a původní adresa funguje dál. Když se na ni telefon nedostane, povol v routeru doménu chytrej-dum.cz (ochrana „DNS rebinding“).
 
+## Internet přes telefon
+
+Nastavuješ dům, kde ještě není internet? V **Účet a doplňky → Nastavení → Internet přes telefon** (nebo v průvodci prvním nastavením) napiš název a heslo
+hotspotu a klepni na **Připojit**. Pak v telefonu hotspot zapni. Dům se připojí sám, domácí síť po kabelu zůstane. Telefon při tom obvykle opustí domácí
+Wi-Fi; stránka si dům na hotspotu najde a nabídne **Otevřít dům**. Počítač s Home Assistantem musí mít Wi-Fi, jinak použij LTE router a kabel. Převod řeči
+(asi 1 GB) radši nech na pevný internet.
+
 ## Proxmox
 
 Běží ti domácí systém na Proxmoxu? Propoj ho v **Systém → Počítač a stroje** (adresa a API token). Pro čtení stačí role PVEAuditor:
@@ -685,6 +692,13 @@ Without PRO the address stays yours, it just leads nowhere. Everything at home k
 the internal address instead of the http one. It leads straight to your home
 in the home network, the traffic doesn't go through the internet, and the original address keeps working. If your phone can't reach it, allow the domain
 chytrej-dum.cz in your router (“DNS rebinding” protection).
+
+### Internet through your phone
+
+Setting up a home that has no internet yet? In **Account and add-ons → Settings → Internet through your phone** (or in the first-run guide) type your
+hotspot's name and password and tap **Connect**. Then turn the hotspot on. Your home joins it by itself and the wired home network stays. Your phone usually
+leaves the home Wi-Fi meanwhile; the page finds your home on the hotspot and offers **Open your home**. The computer with Home Assistant needs Wi-Fi;
+otherwise use an LTE router and a cable. Leave speech recognition (about 1 GB) for a fixed connection.
 
 ### Running on Proxmox
 
