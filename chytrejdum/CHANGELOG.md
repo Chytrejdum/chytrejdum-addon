@@ -1,5 +1,28 @@
 # Co je nového · What's new
 
+## 0.9.164
+
+**Česky**
+
+- **Jeden hlas, pořád stejný:** parťák už nikdy nedočte větu někým jiným. Když jeho hlas zrovna nejde nebo dojdou kredity, mlčí a napíše proč.
+- **Hlas si vybereš:** tužka u jména parťáka → Hlas. Klepneš a hned ho uslyšíš. Na výběr je osm přirozených, Jirka a Kasandra z domu
+  (zdarma, po zapnutí hlasu doma) a hlas zařízení. Hlas z domu použije i hlasové okno Home Assistantu a zařízení v pokojích.
+- **Přirozený hlas i bez PRO:** stačí AI kredity, asi 1 kredit za 330 znaků. Platí to i pro technika, který dům nastavuje na svůj účet.
+- **Měření rekuperace hlasem:** jde i v aplikaci Home Assistant a bez internetu (se zapnutým hlasem doma). Rozumí „pětadvacet“ i „dvacet tři a půl“.
+  Nejasné číslo nezapíše a zeptá se znovu. Řekneš „špatně, dvacet tři“ a opraví poslední zápis. Při výpadku hlasu pípne a měří se dál.
+- Okno se jménem a povahou parťáka se na telefonu vejde celé na displej.
+
+**English**
+
+- **One voice, always the same:** the buddy never finishes a sentence in someone else's voice. If its voice isn't available or credits run out, it stays
+  silent and writes why.
+- **You pick the voice:** pencil next to the buddy's name → Voice. Tap one and you hear it right away: eight natural voices, voices from your home
+  (free, once voice at home is on) and the device's voice. The Home Assistant voice window and room devices use the home voice too.
+- **Natural voice without PRO:** AI credits are enough, about 1 credit per 330 characters. That includes a technician setting up the home on their own account.
+- **Measuring ventilation by voice:** works in the Home Assistant app and without internet too (with voice at home turned on). An unclear number isn't saved;
+  the app asks again. Say “wrong” and the number to fix the last entry. If the voice drops out, it beeps and measuring goes on.
+- The window with the buddy's name and personality now fits on a phone screen.
+
 ## 0.9.163
 
 **Česky**

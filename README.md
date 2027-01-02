@@ -83,7 +83,7 @@ kredity, ne tvoje, a dům zůstává tvůj.
 
 - **Zdarma:** všechny stránky aplikace a základní parťák na jednoduché povely, i bez účtu.
 - **AI kredity:** parťák, který nastavuje, hledá závady, čte fotky a doklady a pamatuje si, co máš rád. Dokoupíš je jednorázově a nepropadají.
-- **PRO:** 1 000 kreditů každý měsíc, přístup na dálku na vlastní adrese, přirozený hlas a ruční režim.
+- **PRO:** 1 000 kreditů každý měsíc, přístup na dálku na vlastní adrese a ruční režim.
 - **Vlastní AI:** Ollama doma nebo klíč k OpenAI, Googlu, Anthropic či OpenRouteru. Bez kreditů ovládá zařízení a odpovídá na otázky.
 
 Ceny jsou na [chytrejdum.cz](https://www.chytrejdum.cz/balicky/).
@@ -182,7 +182,7 @@ buddy then uses their credits, not yours, and the home stays yours.
 
 - **Free:** every page of the app and a basic buddy for simple commands, even without an account.
 - **AI credits:** the buddy that sets things up, tracks down faults, reads photos and documents and remembers what you like. A one-off top-up that never expires.
-- **PRO:** 1,000 credits every month, remote access at your own address, a natural voice and manual mode.
+- **PRO:** 1,000 credits every month, remote access at your own address and manual mode.
 - **Your own AI:** Ollama at home or a key for OpenAI, Google, Anthropic or OpenRouter. Without credits it controls devices and answers questions.
 
 Prices are at [chytrejdum.cz](https://www.chytrejdum.cz/en/plans/).

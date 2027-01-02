@@ -201,7 +201,7 @@ domácího systému běží přes celé okno, do něj tě přepne tlačítko **H
 |---|---|
 | **Zdarma** | všechny stránky aplikace (i bez internetu) a základní parťák na jednoduché povely („zhasni v kuchyni“), i bez účtu |
 | **AI kredity** | parťák, který nastavuje, hledá závady, čte fotky a doklady a pamatuje si, co máš rád. Dokoupíš je jednorázově a nepropadají. |
-| **PRO** | 1 000 kreditů každý měsíc, přístup na dálku na vlastní adrese, přirozený hlas a ruční režim |
+| **PRO** | 1 000 kreditů každý měsíc, přístup na dálku na vlastní adrese a ruční režim |
 
 Kolik kreditů zbývá, vidíš pořád dole v menu a pod odpovědí i to, kolik stála. Balíčky a dokoupení jsou na
 [moje.chytrejdum.cz](https://moje.chytrejdum.cz), ceny na [chytrejdum.cz](https://www.chytrejdum.cz/balicky/). Fotky stojí kredity
@@ -225,8 +225,9 @@ povolené otevírat hlasem. Aplikace ti je nabídne skrýt. Malé modely mluví 
 - **Povídání nahlas:** klepni na vlnky v prázdném poli zprávy a mluv. Parťák po každé odpovědi zase poslouchá. Klepnutím na lištu mu skočíš do řeči,
   slovem „konec“ skončíš. Mikrofon se sám vypne po půl minutě ticha, po zhasnutí telefonu a u karty s heslem nebo potvrzením neposlouchá. Funguje
   v Chrome, Edge a Safari na adrese s https, v aplikaci Home Assistant se zapnutým hlasem doma. Každá věta je jedna zpráva.
-- **Čtení nahlas:** tlačítkem s reproduktorem ti parťák říká, co dělá, a přečte odpověď. S PRO přirozeným hlasem (asi 1 kredit za 330
-  znaků), jinak nejlepším hlasem telefonu nebo domu. Když začneš psát nebo mluvit, zmlkne.
+- **Čtení nahlas:** tlačítkem s reproduktorem ti parťák říká, co dělá, a přečte odpověď. S AI kredity přirozeným hlasem (asi 1 kredit za 330
+  znaků), jinak hlasem domu nebo telefonu. Hlas vybereš tužkou u jména parťáka a mluví vždycky jen jím; když zrovna nejde, mlčí a napíše proč.
+  Když začneš psát nebo mluvit, zmlkne.
 - **Povely hlasem:** jednoduchý povel vyřídí dům sám, hned a bez internetu. Nerozumí skloňovaným názvům? Napiš „přidej přezdívky pro hlas“.
 - **Hlas doma:** napiš „zapni hlas doma“ a jednou potvrď. Dům sám přidá dva oficiální doplňky (Whisper rozumí řeči, Piper mluví), nastaví češtinu,
   dá do hlasového okna parťáka a vyzkouší, že převod řeči funguje. Domácí systém se přitom může jednou restartovat. Stáhne se asi 1 GB
@@ -345,8 +346,10 @@ na naší řídicí jednotce s balíčkem PRO. Popis je v [nápovědě](https://
   i odchylku změníš v nastavení.
 - Hodnoty jdou upravit a sešit s předávacím protokolem stáhnout. Všechno se počítá doma, bez parťáka a kreditů, a projekt je uložený
   zašifrovaně.
-- Rozpoznání řeči potřebuje v telefonu internet, klávesnice ne. Na místní adrese bez https prohlížeč mikrofon nepustí; v Chrome na
-  Androidu to jde povolit, návod je přímo v měření.
+- Měřit hlasem jde v prohlížeči i v aplikaci Home Assistant. Řeč převádí prohlížeč (přes internet), a kde to neumí nebo internet není, tak dům
+  se zapnutým hlasem doma. Mikrofon potřebuje adresu s https, zabezpečenou adresu doma připravíš přímo z měření.
+- Řekneš číslo nebo jméno vyústky s číslem. Nejasné číslo aplikace nezapíše a zeptá se znovu. „Špatně, dvacet tři“ opraví poslední zápis.
+- Stačí AI kredity, PRO ne. S hlasem z domu nebo zařízení měření kredity nestojí. Hlas vybereš dole v měření.
 - Výkon jednotky nastaví aplikace sama, když vybereš zařízení, kterým ho LUFTaTOR předává. Jinak ho nastaví parťák ručním režimem:
   potvrdíš ho jednou a platí, dokud ho neukončíš. Kdybys zapomněl, skončí sám po dvou hodinách klidu (15 až 480 minut). Stejně zapíše
   i hotové scény.
@@ -604,7 +607,7 @@ depending on your browser.
 |---|---|
 | **Free** | every page of the app (even offline) and a basic buddy for simple commands (“turn off the kitchen lights”), even without an account |
 | **AI credits** | the buddy that sets things up, tracks down faults, reads photos and documents and remembers what you like. A one-off top-up that never expires. |
-| **PRO** | 1,000 credits every month, remote access at your own address, a natural voice and manual mode |
+| **PRO** | 1,000 credits every month, remote access at your own address and manual mode |
 
 Your remaining credits are always at the bottom of the menu, and each answer shows what it cost. Plans and top-ups are at
 [moje.chytrejdum.cz](https://moje.chytrejdum.cz), prices at [chytrejdum.cz](https://www.chytrejdum.cz/en/plans/). Photos cost credits too,
@@ -629,8 +632,9 @@ allowed to be opened by voice. The app offers to hide them. Small models speak p
   “goodbye” to end. The microphone turns off after half a minute of silence and when the phone locks, and it doesn't listen while a password or
   confirmation card is waiting. It works in Chrome, Edge and Safari on an https address, and in the Home Assistant app with voice at home turned on.
   Each thing you say is one message.
-- **Reading aloud:** with the speaker button the buddy tells you what it's doing and reads the answer. With PRO in a natural voice (about 1 credit per
-  330 characters), otherwise in the best voice your phone or home has. It goes quiet when you start writing or speaking.
+- **Reading aloud:** with the speaker button the buddy tells you what it's doing and reads the answer. With AI credits in a natural voice (about 1 credit per
+  330 characters), otherwise in your home's or phone's voice.
+  Pick the voice with the pencil next to the buddy's name; it only ever speaks with that one, and if it isn't available it stays silent and writes why. It goes quiet when you start writing or speaking.
 - **Voice commands:** your home handles a simple command by itself, instantly and offline. Doesn't it understand Czech inflected names? Write “add
   nicknames for voice”.
 - **Voice at home:** write “turn on voice at home” and confirm once. Your home adds two official add-ons (Whisper understands speech, Piper speaks),
@@ -750,8 +754,10 @@ control unit with PRO. It's described in [Help](https://www.chytrejdum.cz/en/hel
   the limit and the tolerance in the settings.
 - You can edit the values and download the workbook with the handover protocol. Everything is calculated at home, without the buddy and without credits, and
   the design is stored encrypted.
-- Speech recognition needs the internet on your phone, the keypad doesn't. On a local address without https the browser blocks the microphone; Chrome on
-  Android can allow it, the guide is right in the measuring page.
+- Measuring by voice works in the browser and in the Home Assistant app. The browser turns speech into text over the internet; where it can't, or there
+  is no internet, your home does it with voice at home turned on. The microphone needs an https address; you can set up a secure home address right from the measuring page.
+- Say a number, or an outlet's name with a number. An unclear number isn't saved and the app asks again. “Wrong, twenty-three” fixes the last entry.
+- AI credits are enough, PRO isn't needed. With a voice from your home or device, measuring costs no credits. Pick the voice at the bottom of the measuring page.
 - The app sets the unit's power by itself when you pick the device LUFTaTOR uses to pass it on. Otherwise the buddy sets it in manual mode: you
   confirm once and it lasts until you end it. In case you forget, it ends by itself after two quiet hours (15 to 480 minutes). It writes the
   finished scenes the same way.
