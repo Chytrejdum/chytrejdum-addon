@@ -1,5 +1,25 @@
 # Co je nového · What's new
 
+## 0.9.162
+
+**Česky**
+
+- **Zabezpečená adresa doma:** mikrofon v aplikaci Home Assistant teď půjde i v domácí síti. V Účet a doplňky → Zabezpečená adresa doma ji zapneš
+  jedním kliknutím, zkopíruješ a vložíš do aplikace jako interní adresu. Provoz zůstává doma a původní adresa s http funguje dál.
+- **Parťák ti ji připraví i napíše:** klepni v chatu na mikrofon, nebo napiš „připrav mi zabezpečenou adresu“. V chatu uvidíš průběh a pak adresu
+  s tlačítkem Zkopírovat. Nestojí to kredity, když použiješ mikrofon.
+- **Domácí systém se přitom může jednou restartovat.** Je to ve všech balíčcích a zdarma, dům musí být připojený k účtu.
+- **Tlačítko Zkopírovat** funguje všude i na adrese s http.
+
+**English**
+
+- **Secure address at home:** the microphone in the Home Assistant app can now work in your home network too. Turn it on with one click in Account and
+  add-ons → Secure address at home, copy it and paste it into the app as the internal address. The traffic stays at home and the http address keeps working.
+- **The buddy prepares it and writes it to you:** tap the microphone in the chat, or write “prepare a secure address for me”. The chat shows the progress
+  and then the address with a copy button. It costs no credits when you use the microphone.
+- **The home system may restart once.** It's free in every plan; your home has to be linked to an account.
+- **The Copy button** now works everywhere, on an http address too.
+
 ## 0.9.161
 
 **Česky**

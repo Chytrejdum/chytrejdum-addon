@@ -282,6 +282,11 @@ Přihlašovací stránka je tím vidět z internetu. Tunel se proto spustí až 
 
 Bez PRO ti adresa zůstane, jen nikam nevede. Doma všechno funguje dál.
 
+**Zabezpečená adresa doma** (ve všech balíčcích): mikrofon v aplikaci jde jen na https. V **Účet a doplňky → Zabezpečená adresa doma** klikni na
+**Zapnout**, nebo v chatu klepni na mikrofon či napiš „připrav mi zabezpečenou adresu“. Adresu zkopíruj a v aplikaci Home Assistant ji vlož jako
+interní adresu místo té s http. Vede přímo na dům v domácí síti, provoz nejde
+přes internet a původní adresa funguje dál. Když se na ni telefon nedostane, povol v routeru doménu chytrej-dum.cz (ochrana „DNS rebinding“).
+
 ## Proxmox
 
 Běží ti domácí systém na Proxmoxu? Propoj ho v **Systém → Počítač a stroje** (adresa a API token). Pro čtení stačí role PVEAuditor:
@@ -674,6 +679,12 @@ This makes the sign-in page visible from the internet. That's why the tunnel sta
    someone turns it off, the tunnel stops within a few minutes.
 
 Without PRO the address stays yours, it just leads nowhere. Everything at home keeps working.
+
+**Secure address at home** (every plan): the microphone in the app only works over https. In **Account and add-ons → Secure address at home** click
+**Turn on**, or tap the microphone in the chat or write “prepare a secure address for me”. Copy the address and paste it into the Home Assistant app as
+the internal address instead of the http one. It leads straight to your home
+in the home network, the traffic doesn't go through the internet, and the original address keeps working. If your phone can't reach it, allow the domain
+chytrej-dum.cz in your router (“DNS rebinding” protection).
 
 ### Running on Proxmox
 
